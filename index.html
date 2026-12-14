@@ -356,6 +356,24 @@
     if (e.isIntersecting) enlaces.forEach(a => a.classList.toggle('activo', a.getAttribute('href') === '#' + e.target.id));
   }), { rootMargin: '-45% 0px -50% 0px' });
   document.querySelectorAll('main section').forEach(s => nav.observe(s));
+document.addEventListener("DOMContentLoaded", function () {
+
+    const boton = document.getElementById("botonEntrar");
+    const portada = document.getElementById("inicio");
+    const contenido = document.getElementById("contenido");
+
+    boton.addEventListener("click", function () {
+
+        portada.style.display = "none";
+        contenido.hidden = false;
+
+        document.body.classList.remove("bienvenida");
+
+        window.scrollTo(0, 0);
+
+    });
+
+});
 </script>
 </body>
 </html>
