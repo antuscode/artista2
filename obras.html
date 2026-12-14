@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Obras — Noe Pottes</title>
+<meta name="description" content="Obras · Noe Pottes, artista plástica e ilustradora.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="img/icono.png">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/pagina.css">
+</head>
+<body>
+
+<header>
+  <div class="fila">
+    <a class="marca" href="index.html"><img src="img/emblema.png" alt=""><span>Noe Pottes</span></a>
+    <nav>
+      <a href="index.html#obra">Obra</a>
+      <a href="index.html#sobre">Sobre mí</a>
+      <a href="index.html#contacto">Contacto</a>
+      <button class="idioma" type="button"></button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="obras">
+    <div class="envoltura">
+      <a class="volver" href="index.html#obra">← Volver</a>
+      <div class="cabecera-seccion revelar">
+        <p class="sobretitulo">Obras</p>
+        <h2>Obra original</h2>
+        <p class="texto">Cada pieza es obra original, firmada y sellada.</p>
+      </div>
+      <div class="grilla">
+        <button class="pieza revelar" data-src="img/islas-2.jpg" data-titulo="Islas flotantes I">
+          <span class="img" style="background-image:url(img/islas-2.jpg);background-size:cover;background-position:center"></span>
+          <span class="pie"><small>Obra completa</small>Islas flotantes I</span>
+        </button>
+        <button class="pieza revelar" data-src="img/islas-2.jpg" data-titulo="Islas flotantes I">
+          <span class="img" style="background-image:url(img/islas-2.jpg);background-size:270%;background-position:18% 8%"></span>
+          <span class="pie"><small>Detalle</small>La ballena</span>
+        </button>
+        <button class="pieza revelar" data-src="img/islas-1.jpg" data-titulo="Islas flotantes II">
+          <span class="img" style="background-image:url(img/islas-1.jpg);background-size:240%;background-position:20% 12%"></span>
+          <span class="pie"><small>Detalle</small>La ciudad en lo alto</span>
+        </button>
+        <button class="pieza revelar" data-src="img/islas-2.jpg" data-titulo="Islas flotantes I">
+          <span class="img" style="background-image:url(img/islas-2.jpg);background-size:230%;background-position:88% 52%"></span>
+          <span class="pie"><small>Detalle</small>El árbol</span>
+        </button>
+        <button class="pieza revelar" data-src="img/islas-1.jpg" data-titulo="Islas flotantes II">
+          <span class="img" style="background-image:url(img/islas-1.jpg);background-size:cover;background-position:center"></span>
+          <span class="pie"><small>Obra completa</small>Islas flotantes II</span>
+        </button>
+        <button class="pieza revelar" data-src="img/islas-1.jpg" data-titulo="Islas flotantes II">
+          <span class="img" style="background-image:url(img/islas-1.jpg);background-size:250%;background-position:8% 96%"></span>
+          <span class="pie"><small>Detalle</small>Las cascadas</span>
+        </button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img src="img/sello.png" alt="">
+  © <span id="anio"></span> Noe Pottes · Todas las obras son originales
+</footer>
+
+<div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Obra ampliada">
+  <button aria-label="Cerrar">×</button>
+  <figure><img alt=""><p></p></figure>
+</div>
+
+<script>
+  window.EN_PAGINA = {
+    'Obras — Noe Pottes': 'Works — Noe Pottes',
+    'Obras': 'Works',
+    'Obra original': 'Original work',
+    'Cada pieza es obra original, firmada y sellada.': 'Every piece is an original artwork, signed and stamped.',
+    'Obra completa': 'Full piece',
+    'Detalle': 'Detail',
+    'Islas flotantes I': 'Floating Islands I',
+    'Islas flotantes II': 'Floating Islands II',
+    'La ballena': 'The whale',
+    'La ciudad en lo alto': 'The city above',
+    'El árbol': 'The tree',
+    'Las cascadas': 'The waterfalls'
+  };
+</script>
+<script src="js/pagina.js"></script>
+</body>
+</html>

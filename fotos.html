@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fotos mías — Noe Pottes</title>
+<meta name="description" content="Fotos mías · Noe Pottes, artista plástica e ilustradora.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="img/icono.png">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/pagina.css">
+</head>
+<body>
+
+<header>
+  <div class="fila">
+    <a class="marca" href="index.html"><img src="img/emblema.png" alt=""><span>Noe Pottes</span></a>
+    <nav>
+      <a href="index.html#obra">Obra</a>
+      <a href="index.html#sobre">Sobre mí</a>
+      <a href="index.html#contacto">Contacto</a>
+      <button class="idioma" type="button"></button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="fotos">
+    <div class="envoltura">
+      <a class="volver" href="index.html#obra">← Volver</a>
+      <div class="cabecera-seccion revelar">
+        <p class="sobretitulo">Fotos mías</p>
+        <h2>Detrás de la obra</h2>
+        <p class="texto">La artista en el taller y en su mundo.</p>
+      </div>
+      <!-- TODO: subir fotos a img/ y reemplazar los .pronto por <img src="img/foto-1.jpg" alt="..."> -->
+      <div class="grilla-aire">
+        <div class="pronto vertical revelar">Próximamente</div>
+        <div class="pronto vertical revelar">Próximamente</div>
+        <div class="pronto vertical revelar">Próximamente</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img src="img/sello.png" alt="">
+  © <span id="anio"></span> Noe Pottes · Todas las obras son originales
+</footer>
+
+<script>
+  window.EN_PAGINA = {
+    'Fotos mías — Noe Pottes': 'Photos of me — Noe Pottes',
+    'Fotos mías': 'Photos of me',
+    'Detrás de la obra': 'Behind the artwork',
+    'La artista en el taller y en su mundo.': 'The artist in her studio and in her world.'
+  };
+</script>
+<script src="js/pagina.js"></script>
+</body>
+</html>

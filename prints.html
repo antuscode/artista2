@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prints — Noe Pottes</title>
+<meta name="description" content="Prints · Noe Pottes, artista plástica e ilustradora.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="img/icono.png">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/pagina.css">
+</head>
+<body>
+
+<header>
+  <div class="fila">
+    <a class="marca" href="index.html"><img src="img/emblema.png" alt=""><span>Noe Pottes</span></a>
+    <nav>
+      <a href="index.html#obra">Obra</a>
+      <a href="index.html#sobre">Sobre mí</a>
+      <a href="index.html#contacto">Contacto</a>
+      <button class="idioma" type="button"></button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="prints">
+    <div class="envoltura">
+      <a class="volver" href="index.html#obra">← Volver</a>
+      <div class="cabecera-seccion revelar">
+        <p class="sobretitulo">Prints</p>
+        <h2>Reproducciones de la obra</h2>
+        <p class="texto">Impresiones de mis ilustraciones, para llevar los mundos de Noe a tu casa.</p>
+      </div>
+      <!-- TODO: completar título, medidas/papel y precio de cada print, e imagen en lugar de .pronto -->
+      <div class="prints">
+        <article class="print revelar">
+          <div class="pronto">Próximamente</div>
+          <h3>Título del print</h3>
+          <p class="datos">Medidas · Papel</p>
+          <p class="precio">$ —</p>
+          <a class="pedir" href="index.html#contacto">Consultar</a>
+        </article>
+        <article class="print revelar">
+          <div class="pronto">Próximamente</div>
+          <h3>Título del print</h3>
+          <p class="datos">Medidas · Papel</p>
+          <p class="precio">$ —</p>
+          <a class="pedir" href="index.html#contacto">Consultar</a>
+        </article>
+        <article class="print revelar">
+          <div class="pronto">Próximamente</div>
+          <h3>Título del print</h3>
+          <p class="datos">Medidas · Papel</p>
+          <p class="precio">$ —</p>
+          <a class="pedir" href="index.html#contacto">Consultar</a>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img src="img/sello.png" alt="">
+  © <span id="anio"></span> Noe Pottes · Todas las obras son originales
+</footer>
+
+<script>
+  window.EN_PAGINA = {
+    'Prints — Noe Pottes': 'Prints — Noe Pottes',
+    'Prints': 'Prints',
+    'Reproducciones de la obra': 'Reproductions of the work',
+    'Impresiones de mis ilustraciones, para llevar los mundos de Noe a tu casa.': 'Prints of my illustrations, to bring Noe\'s worlds into your home.',
+    'Título del print': 'Print title',
+    'Medidas · Papel': 'Size · Paper',
+    'Consultar': 'Inquire'
+  };
+</script>
+<script src="js/pagina.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bocetos — Noe Pottes</title>
+<meta name="description" content="Bocetos · Noe Pottes, artista plástica e ilustradora.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="img/icono.png">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/pagina.css">
+</head>
+<body>
+
+<header>
+  <div class="fila">
+    <a class="marca" href="index.html"><img src="img/emblema.png" alt=""><span>Noe Pottes</span></a>
+    <nav>
+      <a href="index.html#obra">Obra</a>
+      <a href="index.html#sobre">Sobre mí</a>
+      <a href="index.html#contacto">Contacto</a>
+      <button class="idioma" type="button"></button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="bocetos">
+    <div class="envoltura">
+      <a class="volver" href="index.html#obra">← Volver</a>
+      <div class="cabecera-seccion revelar">
+        <p class="sobretitulo">Bocetos</p>
+        <h2>Antes de la obra</h2>
+        <p class="texto">Apuntes, estudios y primeras ideas: el camino hasta llegar a cada pieza.</p>
+      </div>
+      <!-- TODO: subir los bocetos a img/ y reemplazar cada .pronto por
+           <button class="pieza revelar" data-src="img/boceto-1.jpg" data-titulo="Título"><span class="img" style="background-image:url(img/boceto-1.jpg);background-size:cover;background-position:center"></span><span class="pie"><small>Boceto</small>Título</span></button>
+           (agregar también <div class="visor" id="visor">…</div> como en obras.html) -->
+      <div class="grilla-aire">
+        <div class="pronto revelar">Próximamente</div>
+        <div class="pronto revelar">Próximamente</div>
+        <div class="pronto revelar">Próximamente</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img src="img/sello.png" alt="">
+  © <span id="anio"></span> Noe Pottes · Todas las obras son originales
+</footer>
+
+<script>
+  window.EN_PAGINA = {
+    'Bocetos — Noe Pottes': 'Sketches — Noe Pottes',
+    'Bocetos': 'Sketches',
+    'Antes de la obra': 'Before the artwork',
+    'Apuntes, estudios y primeras ideas: el camino hasta llegar a cada pieza.': 'Notes, studies and first ideas: the path leading to each piece.'
+  };
+</script>
+<script src="js/pagina.js"></script>
+</body>
+</html>

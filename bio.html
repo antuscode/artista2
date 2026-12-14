@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bio — Noe Pottes</title>
+<meta name="description" content="Bio · Noe Pottes, artista plástica e ilustradora.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="img/icono.png">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/pagina.css">
+</head>
+<body>
+
+<header>
+  <div class="fila">
+    <a class="marca" href="index.html"><img src="img/emblema.png" alt=""><span>Noe Pottes</span></a>
+    <nav>
+      <a href="index.html#obra">Obra</a>
+      <a href="index.html#sobre">Sobre mí</a>
+      <a href="index.html#contacto">Contacto</a>
+      <button class="idioma" type="button"></button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="bio">
+    <div class="envoltura">
+      <a class="volver" href="index.html#obra">← Volver</a>
+      <div class="cabecera-seccion revelar">
+        <p class="sobretitulo">Bio</p>
+        <h2>Noe Pottes</h2>
+      </div>
+      <div class="bio-cuerpo">
+        <div class="emblema revelar" role="img" aria-label="Emblema de Noe Pottes: una ballena sobre la flor de la vida">
+        <svg class="flor" viewBox="0 0 533 440" aria-hidden="true"><circle cx="301" cy="222" r="104"/><circle cx="301.0" cy="118.0" r="104"/><circle cx="391.1" cy="170.0" r="104"/><circle cx="391.1" cy="274.0" r="104"/><circle cx="301.0" cy="326.0" r="104"/><circle cx="210.9" cy="274.0" r="104"/><circle cx="210.9" cy="170.0" r="104"/></svg>
+        <img class="ballena" src="img/ballena.png?v=3" alt="">
+      </div>
+        <div class="revelar">
+          <blockquote>Pinto lugares a los que me gustaría llegar nadando por el aire.</blockquote>
+          <p class="texto">Mundos suspendidos entre la niebla y las estrellas: islas que flotan, cascadas que caen al vacío y ballenas que nadan en el cielo.</p>
+          <p class="texto">Soy artista plástica e ilustradora. Mi trabajo nace de la fantasía, la naturaleza y la geometría sagrada, y busca abrir una ventana a paisajes que solo existen del otro lado del sueño.</p>
+          <p class="texto">Cada pieza es obra original, firmada y sellada.</p>
+          <!-- TODO: agregar acá la biografía completa (formación, exposiciones, trayectoria) -->
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img src="img/sello.png" alt="">
+  © <span id="anio"></span> Noe Pottes · Todas las obras son originales
+</footer>
+
+<script>
+  window.EN_PAGINA = {
+    'Bio — Noe Pottes': 'Bio — Noe Pottes',
+    'Bio': 'Bio',
+    'Emblema de Noe Pottes: una ballena sobre la flor de la vida': 'Noe Pottes emblem: a whale over the flower of life',
+    'Pinto lugares a los que me gustaría llegar nadando por el aire.': 'I paint places I would love to reach by swimming through the air.',
+    'Mundos suspendidos entre la niebla y las estrellas: islas que flotan, cascadas que caen al vacío y ballenas que nadan en el cielo.': 'Worlds suspended between mist and stars: floating islands, waterfalls pouring into the void and whales that swim across the sky.',
+    'Soy artista plástica e ilustradora. Mi trabajo nace de la fantasía, la naturaleza y la geometría sagrada, y busca abrir una ventana a paisajes que solo existen del otro lado del sueño.': 'I am a visual artist and illustrator. My work is born from fantasy, nature and sacred geometry, and seeks to open a window onto landscapes that only exist on the other side of dreams.',
+    'Cada pieza es obra original, firmada y sellada.': 'Every piece is an original artwork, signed and stamped.'
+  };
+</script>
+<script src="js/pagina.js"></script>
+</body>
+</html>
