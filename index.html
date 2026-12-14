@@ -139,12 +139,13 @@
     <h1>Noe Pottes</h1>
     <img class="firma" src="img/firma.png" alt="Firma de Noe Pottes">
     <p class="rol">Artista Plástica · Ilustradora</p>
-    <a class="entrar" href="#obra" id="botonEntrar">Entrar</a>
+    <button type="button" class="entrar" id="botonEntrar">Entrar</button>
   </div>
 </section>
 
 <!-- CABECERA -->
 <header>
+  <main id="contenido" hidden>
   <div class="fila">
     <a class="marca" href="#inicio"><img src="img/emblema.png" alt=""><span>Noe Pottes</span></a>
     <nav>
@@ -232,7 +233,7 @@
   <button aria-label="Cerrar">×</button>
   <figure><img alt=""><p></p></figure>
 </div>
-
+</main>
 <script>
   document.getElementById('anio').textContent = new Date().getFullYear();
 

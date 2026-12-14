@@ -61,18 +61,21 @@
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } }), { threshold: .12 });
   document.querySelectorAll('.revelar').forEach(el => io.observe(el));
 })();
-// BOTÓN ENTRAR
+document.addEventListener("DOMContentLoaded", function () {
 
-document.getElementById("botonEntrar").addEventListener("click", function(event) {
+    const boton = document.getElementById("botonEntrar");
+    const portada = document.getElementById("inicio");
+    const contenido = document.getElementById("contenido");
 
-    event.preventDefault();
+    boton.addEventListener("click", function () {
 
-    document.body.classList.remove("bienvenida");
+        portada.style.display = "none";
+        contenido.hidden = false;
 
-    document.querySelector(".portada").classList.remove("pantalla-inicial");
+        document.body.classList.remove("bienvenida");
 
-    document.getElementById("obra").scrollIntoView({
-        behavior: "smooth"
+        window.scrollTo(0, 0);
+
     });
 
 });
