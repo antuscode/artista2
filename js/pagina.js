@@ -61,21 +61,3 @@
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } }), { threshold: .12 });
   document.querySelectorAll('.revelar').forEach(el => io.observe(el));
 })();
-document.addEventListener("DOMContentLoaded", function () {
-
-    const boton = document.getElementById("botonEntrar");
-    const portada = document.getElementById("inicio");
-    const contenido = document.getElementById("contenido");
-
-    boton.addEventListener("click", function () {
-
-        portada.style.display = "none";
-        contenido.hidden = false;
-
-        document.body.classList.remove("bienvenida");
-
-        window.scrollTo(0, 0);
-
-    });
-
-});
