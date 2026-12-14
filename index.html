@@ -148,7 +148,7 @@
 
 <!-- PORTADA -->
 <section class="portada pantalla-inicial" id="inicio">
-  <video id="videoPortada" muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+  <video id="videoPortada" src="video/portada-sonido.mp4" poster="video/portada-sonido.jpg" muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
   <button class="idioma" type="button"></button>
   <button class="sonido" id="botonSonido" type="button" aria-pressed="false" hidden>🔇</button>
   <div class="centro">
@@ -326,30 +326,12 @@
   try { guardado = localStorage.getItem('idioma') || 'es'; } catch (e) {}
   ponerIdioma(guardado);
 
-  // Video de portada: vertical en pantallas altas, 4K solo si la pantalla lo aprovecha
+  // Video de portada (con sonido). Si la persona pidió menos movimiento, queda solo la imagen.
   const video = document.getElementById('videoPortada');
-  const sinMovimiento = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let videoActual = '';
-  const VIDEO_SONORO = 'video/portada-sonido.mp4';   // video con audio (si el archivo no existe, se usan los de antes)
-  let usandoSonoro = true;
-  function elegirVideo() {
-    const vertical = innerHeight > innerWidth;
-    if (usandoSonoro) {
-      if (videoActual === 'sonoro') return;
-      videoActual = 'sonoro';
-      video.poster = 'video/' + (vertical ? 'portada-vertical' : 'portada') + '.jpg';
-      if (sinMovimiento) return;
-      video.src = VIDEO_SONORO;
-      video.play().catch(() => {});
-      return;
-    }
-    const pixeles = Math.max(screen.width, screen.height) * (devicePixelRatio || 1);
-    const nombre = vertical ? 'portada-vertical' : (pixeles > 2200 ? 'portada-4k' : 'portada-1080');
-    if (nombre === videoActual) return;
-    videoActual = nombre;
-    video.poster = 'video/' + (vertical ? 'portada-vertical' : 'portada') + '.jpg';
-    if (sinMovimiento) return;
-    video.src = 'video/' + nombre + '.mp4';
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    video.removeAttribute('src');
+    video.load();
+  } else {
     video.play().catch(() => {});
   }
   // Botón de sonido: el video arranca en silencio (los navegadores no permiten otra cosa) y la persona lo activa cuando quiere
@@ -367,18 +349,9 @@
     actualizarSonido();
   });
   document.querySelectorAll('.idioma').forEach(b => b.addEventListener('click', actualizarSonido));
-  video.addEventListener('loadedmetadata', () => { if (usandoSonoro) { botonSonido.hidden = false; actualizarSonido(); } });
-  video.addEventListener('error', () => {
-    if (!usandoSonoro) return;
-    usandoSonoro = false; videoActual = ''; botonSonido.hidden = true;   // no está el video con sonido: vuelve a los de antes
-    elegirVideo();
-  });
+  video.addEventListener('loadedmetadata', () => { botonSonido.hidden = false; actualizarSonido(); });
   video.muted = true;   // siempre arranca en silencio
   actualizarSonido();
-
-  elegirVideo();
-  let espera;
-  addEventListener('resize', () => { clearTimeout(espera); espera = setTimeout(elegirVideo, 300); });
 
   // Volver arriba
   const arriba = document.querySelector('.arriba');
