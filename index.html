@@ -47,6 +47,9 @@
   .portada.pantalla-inicial { position: fixed; inset: 0; width: 100%; height: 100vh; height: 100svh; z-index: 9999; touch-action: none; }
   .entrar { font-family: inherit; color: inherit; cursor: pointer; }
 
+  .portada .sonido { position: absolute; top: 22px; left: 28px; z-index: 3; font-size: 1.05rem; line-height: 1; padding: 7px 12px; color: var(--hueso); background: rgba(0,0,0,.3); border: 1px solid rgba(236,232,225,.55); backdrop-filter: blur(3px); cursor: pointer; transition: background .3s, border-color .3s; }
+  .portada .sonido:hover, .portada .sonido:focus-visible { background: rgba(236,232,225,.2); border-color: var(--hueso); outline: none; }
+  .portada .sonido[hidden] { display: none; }
   @keyframes aparecer { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
 
   /* ---------- Cabecera ---------- */
@@ -147,6 +150,7 @@
 <section class="portada pantalla-inicial" id="inicio">
   <video id="videoPortada" muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
   <button class="idioma" type="button"></button>
+  <button class="sonido" id="botonSonido" type="button" aria-pressed="false" hidden>🔇</button>
   <div class="centro">
     <h1>Noe Pottes</h1>
     <img class="firma" src="img/firma.png" alt="Firma de Noe Pottes">
@@ -326,8 +330,19 @@
   const video = document.getElementById('videoPortada');
   const sinMovimiento = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let videoActual = '';
+  const VIDEO_SONORO = 'video/portada-sonido.mp4';   // video con audio (si el archivo no existe, se usan los de antes)
+  let usandoSonoro = true;
   function elegirVideo() {
     const vertical = innerHeight > innerWidth;
+    if (usandoSonoro) {
+      if (videoActual === 'sonoro') return;
+      videoActual = 'sonoro';
+      video.poster = 'video/' + (vertical ? 'portada-vertical' : 'portada') + '.jpg';
+      if (sinMovimiento) return;
+      video.src = VIDEO_SONORO;
+      video.play().catch(() => {});
+      return;
+    }
     const pixeles = Math.max(screen.width, screen.height) * (devicePixelRatio || 1);
     const nombre = vertical ? 'portada-vertical' : (pixeles > 2200 ? 'portada-4k' : 'portada-1080');
     if (nombre === videoActual) return;
@@ -337,6 +352,30 @@
     video.src = 'video/' + nombre + '.mp4';
     video.play().catch(() => {});
   }
+  // Botón de sonido: el video arranca en silencio (los navegadores no permiten otra cosa) y la persona lo activa cuando quiere
+  const botonSonido = document.getElementById('botonSonido');
+  function actualizarSonido() {
+    const suena = !video.muted;
+    const en = document.documentElement.lang === 'en';
+    botonSonido.textContent = suena ? '🔊' : '🔇';
+    botonSonido.setAttribute('aria-pressed', suena);
+    botonSonido.setAttribute('aria-label', suena ? (en ? 'Turn sound off' : 'Desactivar sonido') : (en ? 'Turn sound on' : 'Activar sonido'));
+  }
+  botonSonido.addEventListener('click', () => {
+    video.muted = !video.muted;
+    if (video.paused) video.play().catch(() => {});
+    actualizarSonido();
+  });
+  document.querySelectorAll('.idioma').forEach(b => b.addEventListener('click', actualizarSonido));
+  video.addEventListener('loadedmetadata', () => { if (usandoSonoro) { botonSonido.hidden = false; actualizarSonido(); } });
+  video.addEventListener('error', () => {
+    if (!usandoSonoro) return;
+    usandoSonoro = false; videoActual = ''; botonSonido.hidden = true;   // no está el video con sonido: vuelve a los de antes
+    elegirVideo();
+  });
+  video.muted = true;   // siempre arranca en silencio
+  actualizarSonido();
+
   elegirVideo();
   let espera;
   addEventListener('resize', () => { clearTimeout(espera); espera = setTimeout(elegirVideo, 300); });
