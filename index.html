@@ -39,6 +39,14 @@
   .portada .rol { font-family: var(--serif); font-size: clamp(1.3rem, 2.6vw, 2rem); letter-spacing: .04em; margin-top: 6px; text-shadow: 0 2px 18px rgba(0,0,0,.8); }
   .entrar { display: inline-block; margin-top: 38px; padding: 13px 46px; border: 1px solid rgba(236,232,225,.75); font-size: .8rem; letter-spacing: .42em; text-indent: .42em; text-transform: uppercase; background: rgba(0,0,0,.25); backdrop-filter: blur(3px); transition: background .35s, color .35s, border-color .35s; }
   .entrar:hover, .entrar:focus-visible { background: var(--hueso); color: #000; border-color: var(--hueso); outline: none; }
+  /* ---------- Pantalla de bienvenida ---------- */
+  /* Mientras el <body> tiene la clase "bienvenida" solo existe la portada: no hay nada que deslizar. */
+  body.bienvenida { overflow: hidden; height: 100vh; height: 100svh; }
+  body.bienvenida #contenido { display: none; }
+  body:not(.bienvenida) #inicio { display: none; }
+  .portada.pantalla-inicial { position: fixed; inset: 0; width: 100%; height: 100vh; height: 100svh; z-index: 9999; touch-action: none; }
+  .entrar { font-family: inherit; color: inherit; cursor: pointer; }
+
   @keyframes aparecer { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
 
   /* ---------- Cabecera ---------- */
@@ -130,6 +138,10 @@
 </style>
 </head>
 <body class="bienvenida">
+<script>
+  // Si llegás desde otra página del sitio (index.html#obra, #sobre, #contacto) entrás directo, sin portada.
+  if (location.hash && location.hash !== '#inicio') document.body.classList.remove('bienvenida');
+</script>
 
 <!-- PORTADA -->
 <section class="portada pantalla-inicial" id="inicio">
@@ -143,11 +155,13 @@
   </div>
 </section>
 
+<!-- TODO EL SITIO (se muestra al tocar Entrar) -->
+<div id="contenido">
+
 <!-- CABECERA -->
 <header>
-  <main id="contenido" hidden>
   <div class="fila">
-    <a class="marca" href="#inicio"><img src="img/emblema.png" alt=""><span>Noe Pottes</span></a>
+    <a class="marca" href="#obra"><img src="img/emblema.png" alt=""><span>Noe Pottes</span></a>
     <nav>
       <a href="#obra">Obra</a>
       <a href="#sobre">Sobre mí</a>
@@ -233,7 +247,7 @@
   <button aria-label="Cerrar">×</button>
   <figure><img alt=""><p></p></figure>
 </div>
-</main>
+</div><!-- /contenido -->
 <script>
   document.getElementById('anio').textContent = new Date().getFullYear();
 
@@ -356,24 +370,18 @@
     if (e.isIntersecting) enlaces.forEach(a => a.classList.toggle('activo', a.getAttribute('href') === '#' + e.target.id));
   }), { rootMargin: '-45% 0px -50% 0px' });
   document.querySelectorAll('main section').forEach(s => nav.observe(s));
-document.addEventListener("DOMContentLoaded", function () {
 
-    const boton = document.getElementById("botonEntrar");
-    const portada = document.getElementById("inicio");
-    const contenido = document.getElementById("contenido");
-
-    boton.addEventListener("click", function () {
-
-        portada.style.display = "none";
-        contenido.hidden = false;
-
-        document.body.classList.remove("bienvenida");
-
-        window.scrollTo(0, 0);
-
-    });
-
-});
+  // Pantalla de bienvenida: solo se ve la portada hasta tocar "Entrar"
+  const botonEntrar = document.getElementById('botonEntrar');
+  function entrar() {
+    if (!document.body.classList.contains('bienvenida')) return;
+    document.body.classList.remove('bienvenida');
+    video.pause();
+    scrollTo(0, 0);
+  }
+  botonEntrar.addEventListener('click', entrar);
+  addEventListener('keydown', e => { if (e.key === 'Enter' && e.target === document.body) entrar(); });
+  if (!document.body.classList.contains('bienvenida')) video.pause();
 </script>
 </body>
 </html>
