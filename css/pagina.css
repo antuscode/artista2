@@ -1,0 +1,116 @@
+  :root {
+    --negro: #000;
+    --tinta: #0c0c0c;
+    --hueso: #ece8e1;
+    --gris: #9a9a9a;
+    --agua: #6fd6d0;
+    --serif: "Cormorant Garamond", Georgia, serif;
+    --sans: "Montserrat", "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--negro); color: var(--hueso); font-family: var(--sans); font-weight: 300; line-height: 1.7; }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; text-decoration: none; }
+
+  /* ---------- Cabecera ---------- */
+  header { position: sticky; top: 0; z-index: 20; background: rgba(0,0,0,.92); backdrop-filter: blur(10px); }
+  header .fila { padding: 8px 28px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+  .marca { display: flex; align-items: center; gap: 12px; letter-spacing: .32em; font-size: .85rem; font-weight: 600; text-transform: uppercase; }
+  .marca img { height: 44px; width: auto; }
+  nav { display: flex; gap: 26px; font-size: .8rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+  nav a { padding: 6px 0; transition: color .25s; color: #b0b0b0; }
+  nav a:hover, nav a.activo { color: var(--agua); }
+
+  .idioma { font: inherit; font-size: .7rem; letter-spacing: .25em; text-indent: .25em; color: var(--hueso); background: rgba(0,0,0,.3); border: 1px solid rgba(236,232,225,.55); padding: 7px 12px; cursor: pointer; transition: background .3s, color .3s, border-color .3s; }
+  .idioma:hover, .idioma:focus-visible { background: var(--hueso); color: #000; border-color: var(--hueso); outline: none; }
+  nav { align-items: center; }
+
+  /* ---------- Secciones ---------- */
+  section { scroll-margin-top: 70px; }
+  .envoltura { max-width: 1240px; margin: 0 auto; padding: 90px 28px; }
+  h2 { font-family: var(--sans); font-weight: 600; font-size: clamp(1.7rem, 3.2vw, 2.4rem); line-height: 1.15; letter-spacing: .01em; }
+  .sobretitulo { font-size: .72rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--agua); margin-bottom: 14px; }
+  p.texto { color: #bdbdbd; font-size: .95rem; max-width: 46ch; }
+
+  /* Obra */
+  .grilla { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
+  .pieza { position: relative; aspect-ratio: 4 / 3; overflow: hidden; border: 0; padding: 0; cursor: zoom-in; background: var(--tinta); display: block; width: 100%; }
+  .pieza span.img { position: absolute; inset: 0; background-repeat: no-repeat; transition: transform 1.1s cubic-bezier(.2,.7,.2,1), filter .5s; }
+  .pieza:hover span.img, .pieza:focus-visible span.img { transform: scale(1.05); filter: brightness(.55); }
+  .pieza figcaption, .pieza .pie { position: absolute; left: 0; right: 0; bottom: 0; padding: 34px 16px 14px; text-align: left; font-family: var(--sans); font-weight: 600; font-size: 1rem; color: #fff; background: linear-gradient(transparent, rgba(0,0,0,.85)); opacity: 0; transform: translateY(8px); transition: opacity .35s, transform .35s; }
+  .pieza .pie small { display: block; font-family: var(--sans); font-size: .62rem; letter-spacing: .3em; text-transform: uppercase; color: var(--agua); }
+  .pieza:hover .pie, .pieza:focus-visible .pie { opacity: 1; transform: none; }
+  .pieza:focus-visible { outline: 2px solid var(--agua); outline-offset: -2px; }
+
+  /* Sobre mí */
+  .sobre { background: var(--tinta); }
+  .sobre .envoltura { display: grid; grid-template-columns: 1fr 1.1fr; gap: 70px; align-items: center; }
+  .sobre .emblema { position: relative; width: min(460px, 86%); margin: 0 auto; aspect-ratio: 533 / 440; }
+  .emblema .flor, .emblema .ballena { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .emblema .flor { overflow: visible; fill: none; stroke: #fff; stroke-width: 3; transform-origin: 56.47% 50.45%; animation: girar 90s linear infinite, latir 8s ease-in-out infinite; }
+  .emblema .ballena { animation: nadar 9s ease-in-out infinite; transform-origin: 55% 50%; will-change: transform; }
+  @keyframes girar { to { rotate: 360deg } }
+  @keyframes latir { 0%, 100% { opacity: .55 } 50% { opacity: 1 } }
+  @keyframes nadar {
+    0%, 100% { transform: translate(-2%, 2.5%) rotate(-2.5deg) }
+    50% { transform: translate(2%, -3%) rotate(2deg) }
+  }
+  .sobre p.texto + p.texto { margin-top: 16px; }
+  .sobre blockquote { font-family: var(--serif); font-style: italic; font-size: 1.55rem; line-height: 1.35; color: var(--hueso); margin: 26px 0; padding-left: 20px; border-left: 1px solid var(--agua); }
+
+  footer { padding: 44px 28px 50px; text-align: center; color: #c4c4c4; font-size: .78rem; letter-spacing: .04em; }
+  footer img { width: 86px; margin: 0 auto 14px; opacity: .8; }
+
+  /* Visor */
+  .visor { position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,.96); display: none; place-items: center; padding: 4vmin; cursor: zoom-out; }
+  .visor.abierto { display: grid; animation: aparecer .35s both; }
+  .visor img { max-height: 86vh; max-width: 92vw; box-shadow: 0 30px 90px rgba(0,0,0,.9); }
+  .visor p { font-family: var(--sans); font-weight: 600; font-size: 1rem; text-align: center; margin-top: 14px; }
+  .visor button { position: absolute; top: 18px; right: 24px; background: none; border: 0; color: var(--hueso); font-size: 2rem; cursor: pointer; line-height: 1; }
+
+  .revelar { opacity: 0; transform: translateY(24px); transition: opacity .9s, transform .9s; }
+  .revelar.visible { opacity: 1; transform: none; }
+
+  @media (max-width: 900px) {
+    .obra, .sobre .envoltura { grid-template-columns: 1fr; gap: 40px; }
+    .obra .intro { position: static; }
+    .envoltura { padding: 64px 20px; }
+    .grilla { grid-template-columns: repeat(2, 1fr); }
+      nav { gap: 18px; font-size: .66rem; letter-spacing: .18em; }
+    .marca span { display: none; }
+    .pieza .pie { opacity: 1; transform: none; font-size: 1rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .revelar { opacity: 1; transform: none; transition: none; }
+    .emblema .flor, .emblema .ballena { animation: none; }
+  }
+
+  /* ---------- Páginas internas ---------- */
+  .volver { display: inline-block; margin-bottom: 34px; font-size: .74rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #b0b0b0; transition: color .25s; }
+  .volver:hover, .volver:focus-visible { color: var(--agua); outline: none; }
+  .cabecera-seccion { margin-bottom: 44px; }
+  .cabecera-seccion p.texto { margin-top: 14px; }
+  .grilla-aire { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .pronto { position: relative; aspect-ratio: 4 / 3; display: grid; place-items: center; text-align: center; border: 1px dashed #333; background: var(--tinta); color: var(--gris); font-size: .68rem; letter-spacing: .3em; text-indent: .3em; text-transform: uppercase; padding: 12px; }
+  .pronto.vertical { aspect-ratio: 3 / 4; }
+  .prints { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+  .print .pronto { aspect-ratio: 4 / 5; }
+  .print h3 { font-family: var(--sans); font-weight: 600; font-size: 1rem; margin-top: 16px; }
+  .print .datos { color: #bdbdbd; font-size: .82rem; }
+  .print .precio { color: var(--agua); font-size: .8rem; font-weight: 600; letter-spacing: .12em; margin-top: 4px; }
+  .print .pedir { display: inline-block; margin-top: 14px; padding: 10px 24px; border: 1px solid #3a3a3a; font-size: .7rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; transition: border-color .3s, color .3s; }
+  .print .pedir:hover { border-color: var(--agua); color: var(--agua); }
+  .arkelyon-cuerpo { display: grid; grid-template-columns: 1fr 1.1fr; gap: 70px; align-items: center; }
+  .arkelyon-cuerpo .pronto { aspect-ratio: 1 / 1; }
+  .arkelyon-cuerpo .mini { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
+  .arkelyon-cuerpo .mini .pronto { font-size: .58rem; letter-spacing: .2em; text-indent: .2em; }
+  .bio-cuerpo { display: grid; grid-template-columns: 1fr 1.1fr; gap: 70px; align-items: center; }
+  @media (max-width: 900px) {
+    .grilla-aire { grid-template-columns: repeat(2, 1fr); }
+    .prints { grid-template-columns: 1fr; gap: 40px; }
+    .arkelyon-cuerpo, .bio-cuerpo { grid-template-columns: 1fr; gap: 40px; }
+    nav { overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
+    nav::-webkit-scrollbar { display: none; }
+  }
