@@ -71,6 +71,7 @@
   .pieza .pie small { display: block; font-family: var(--sans); font-size: .62rem; letter-spacing: .3em; text-transform: uppercase; color: var(--agua); }
   .pieza:hover .pie, .pieza:focus-visible .pie { opacity: 1; transform: none; }
   .pieza:focus-visible { outline: 2px solid var(--agua); outline-offset: -2px; }
+  a.pieza { cursor: pointer; }
 
   /* Sobre mí */
   .sobre { background: var(--tinta); }
@@ -159,30 +160,30 @@
   <!-- OBRA -->
   <section id="obra">
       <div class="grilla">
-        <button class="pieza revelar" data-src="img/islas-2.jpg" data-titulo="Islas flotantes I">
-          <span class="img" style="background-image:url(img/islas-2.jpg);background-size:cover;background-position:center"></span>
-          <span class="pie"><small>Obra completa</small>Islas flotantes I</span>
-        </button>
-        <button class="pieza revelar" data-src="img/islas-2.jpg" data-titulo="Islas flotantes I">
-          <span class="img" style="background-image:url(img/islas-2.jpg);background-size:270%;background-position:18% 8%"></span>
-          <span class="pie"><small>Detalle</small>La ballena</span>
-        </button>
-        <button class="pieza revelar" data-src="img/islas-1.jpg" data-titulo="Islas flotantes II">
-          <span class="img" style="background-image:url(img/islas-1.jpg);background-size:240%;background-position:20% 12%"></span>
-          <span class="pie"><small>Detalle</small>La ciudad en lo alto</span>
-        </button>
-        <button class="pieza revelar" data-src="img/islas-2.jpg" data-titulo="Islas flotantes I">
-          <span class="img" style="background-image:url(img/islas-2.jpg);background-size:230%;background-position:88% 52%"></span>
-          <span class="pie"><small>Detalle</small>El árbol</span>
-        </button>
-        <button class="pieza revelar" data-src="img/islas-1.jpg" data-titulo="Islas flotantes II">
-          <span class="img" style="background-image:url(img/islas-1.jpg);background-size:cover;background-position:center"></span>
-          <span class="pie"><small>Obra completa</small>Islas flotantes II</span>
-        </button>
-        <button class="pieza revelar" data-src="img/islas-1.jpg" data-titulo="Islas flotantes II">
+        <a class="pieza revelar" href="bocetos.html">
           <span class="img" style="background-image:url(img/islas-1.jpg);background-size:250%;background-position:8% 96%"></span>
-          <span class="pie"><small>Detalle</small>Las cascadas</span>
-        </button>
+          <span class="pie"><small>Proceso</small>Bocetos</span>
+        </a>
+        <a class="pieza revelar" href="obras.html">
+          <span class="img" style="background-image:url(img/islas-2.jpg);background-size:cover;background-position:center"></span>
+          <span class="pie"><small>Colección</small>Obras</span>
+        </a>
+        <a class="pieza revelar" href="arkelyon.html">
+          <span class="img" style="background-image:url(img/islas-1.jpg);background-size:240%;background-position:20% 12%"></span>
+          <span class="pie"><small>Universo</small>El universo Arkelyon</span>
+        </a>
+        <a class="pieza revelar" href="fotos.html">
+          <span class="img" style="background-image:url(img/emblema.png);background-size:42% auto;background-position:center"></span>
+          <span class="pie"><small>Galería</small>Fotos mías</span>
+        </a>
+        <a class="pieza revelar" href="prints.html">
+          <span class="img" style="background-image:url(img/islas-2.jpg);background-size:230%;background-position:88% 52%"></span>
+          <span class="pie"><small>Tienda</small>Prints</span>
+        </a>
+        <a class="pieza revelar" href="bio.html">
+          <span class="img" style="background-image:url(img/firma.png);background-size:55% auto;background-position:center"></span>
+          <span class="pie"><small>Artista</small>Bio</span>
+        </a>
       </div>
   </section>
 
@@ -241,6 +242,18 @@
     'Artista Plástica · Ilustradora': 'Visual Artist · Illustrator',
     'Entrar': 'Enter',
     'Obra': 'Work',
+    'Proceso': 'Process',
+    'Colección': 'Collection',
+    'Universo': 'Universe',
+    'Galería': 'Gallery',
+    'Tienda': 'Shop',
+    'Artista': 'Artist',
+    'Bocetos': 'Sketches',
+    'Obras': 'Works',
+    'El universo Arkelyon': 'The Arkelyon universe',
+    'Fotos mías': 'Photos of me',
+    'Prints': 'Prints',
+    'Bio': 'Bio',
     'Sobre mí': 'About',
     'Contacto': 'Contact',
     'Mundos suspendidos entre la niebla y las estrellas: islas que flotan, cascadas que caen al vacío y ballenas que nadan en el cielo.': 'Worlds suspended between mist and stars: floating islands, waterfalls pouring into the void and whales that swim across the sky.',
@@ -322,7 +335,7 @@
   const visor = document.getElementById('visor');
   const vImg = visor.querySelector('img'), vTxt = visor.querySelector('p');
   let ultimo = null;
-  document.querySelectorAll('.pieza').forEach(p => p.addEventListener('click', () => {
+  document.querySelectorAll('.pieza[data-src]').forEach(p => p.addEventListener('click', () => {
     ultimo = p;
     vImg.src = p.dataset.src; vImg.alt = p.dataset.titulo; vTxt.textContent = p.dataset.titulo;
     visor.classList.add('abierto');
