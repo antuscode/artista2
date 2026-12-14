@@ -114,33 +114,3 @@
     nav { overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
     nav::-webkit-scrollbar { display: none; }
   }
-/* PANTALLA DE BIENVENIDA */
-
-body.bienvenida {
-    overflow: hidden;
-}
-
-.portada.pantalla-inicial {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100vh;
-    height: 100svh;
-    z-index: 9999;
-}
-body.bienvenida {
-    overflow: hidden;
-}
-
-#contenido[hidden] {
-    display: none !important;
-}
-
-.portada.pantalla-inicial {
-    position: fixed;
-    inset: 0;
-    width: 100%;
-    height: 100vh;
-    z-index: 9999;
-}
