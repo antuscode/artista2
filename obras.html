@@ -4,93 +4,95 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Obras — Noe Pottes</title>
-<meta name="description" content="Obras · Noe Pottes, artista plástica e ilustradora.">
+<meta name="description" content="Obras · Noe Pottes, artista visual e ilustradora.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="img/icono.png">
 <link rel="apple-touch-icon" href="img/icono-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/pagina.css">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/sitio.css">
 </head>
-<body>
+<body class="sitio">
 
-<header>
-  <div class="fila">
-    <a class="marca" href="index.html"><img src="img/emblema.png" alt=""><span>Noe Pottes</span></a>
-    <nav>
-      <a href="index.html#obra">Obra</a>
-      <a href="index.html#sobre">Sobre mí</a>
-      <a href="index.html#contacto">Contacto</a>
-      <button class="idioma" type="button"></button>
+<header class="cab" id="cabecera">
+  <div class="cab-fila">
+    <a class="logo" href="index.html#principal"><img src="img/firma.png" alt="Noe Pottes"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menú"><span></span><span></span></button>
+    <nav id="menu" aria-label="Principal">
+      <ul>
+        <li class="tiene-sub activo"><a href="obras.html" aria-current="page">Obras</a><button class="sub-btn" type="button" aria-expanded="false" aria-label="Mostrar submenú"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+          <ul class="sub">
+            <li><a href="obras.html" aria-current="page">Obras</a></li>
+            <li><a href="bocetos.html">Bocetos</a></li>
+          </ul>
+        </li>
+        <li><a href="arkelyon.html">El universo Arkelyon</a></li>
+        <li><a href="prints.html">Prints</a></li>
+        <li class="tiene-sub"><a href="bio.html">Acerca de</a><button class="sub-btn" type="button" aria-expanded="false" aria-label="Mostrar submenú"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+          <ul class="sub">
+            <li><a href="bio.html">Bio</a></li>
+            <li><a href="fotos.html">Fotos mías</a></li>
+            <li><a href="index.html#contacto">Contacto</a></li>
+          </ul>
+        </li>
+        <li><button class="idioma" type="button"></button></li>
+      </ul>
     </nav>
   </div>
 </header>
 
 <main>
-  <section id="obras">
-    <div class="envoltura">
-      <a class="volver" href="index.html#obra">← Volver</a>
-      <div class="cabecera-seccion revelar">
-        <p class="sobretitulo">Obras</p>
-        <h2>Obra original</h2>
-        <p class="texto">Cada pieza es obra original, firmada y sellada.</p>
-      </div>
-      <div class="grilla">
-        <button class="pieza revelar" data-src="img/islas-2.jpg" data-titulo="Islas flotantes I">
-          <span class="img" style="background-image:url(img/islas-2.jpg);background-size:cover;background-position:center"></span>
-          <span class="pie"><small>Obra completa</small>Islas flotantes I</span>
-        </button>
-        <button class="pieza revelar" data-src="img/islas-2.jpg" data-titulo="Islas flotantes I">
-          <span class="img" style="background-image:url(img/islas-2.jpg);background-size:270%;background-position:18% 8%"></span>
-          <span class="pie"><small>Detalle</small>La ballena</span>
-        </button>
-        <button class="pieza revelar" data-src="img/islas-1.jpg" data-titulo="Islas flotantes II">
-          <span class="img" style="background-image:url(img/islas-1.jpg);background-size:240%;background-position:20% 12%"></span>
-          <span class="pie"><small>Detalle</small>La ciudad en lo alto</span>
-        </button>
-        <button class="pieza revelar" data-src="img/islas-2.jpg" data-titulo="Islas flotantes I">
-          <span class="img" style="background-image:url(img/islas-2.jpg);background-size:230%;background-position:88% 52%"></span>
-          <span class="pie"><small>Detalle</small>El árbol</span>
-        </button>
-        <button class="pieza revelar" data-src="img/islas-1.jpg" data-titulo="Islas flotantes II">
-          <span class="img" style="background-image:url(img/islas-1.jpg);background-size:cover;background-position:center"></span>
-          <span class="pie"><small>Obra completa</small>Islas flotantes II</span>
-        </button>
-        <button class="pieza revelar" data-src="img/islas-1.jpg" data-titulo="Islas flotantes II">
-          <span class="img" style="background-image:url(img/islas-1.jpg);background-size:250%;background-position:8% 96%"></span>
-          <span class="pie"><small>Detalle</small>Las cascadas</span>
-        </button>
-      </div>
+  <div class="pagina">
+    <header class="pag-cab"><h1>Obras</h1></header>
+    <div class="galeria">
+      <figure class="obra">
+        <button class="obra-btn" type="button" data-src="img/obra-archipielago-azul.jpg" data-titulo="Archipiélago Azul"><img src="img/obra-archipielago-azul.jpg" alt="Archipiélago Azul" loading="lazy"></button>
+        <figcaption>Archipiélago Azul<small>Digital, 2026</small></figcaption>
+      </figure>
+      <figure class="obra">
+        <button class="obra-btn" type="button" data-src="img/obra-atravesar.jpg" data-titulo="Atravesar"><img src="img/obra-atravesar.jpg" alt="Atravesar" loading="lazy"></button>
+        <figcaption>Atravesar<small>Digital, 2026</small></figcaption>
+      </figure>
+      <figure class="obra">
+        <button class="obra-btn" type="button" data-src="img/obra-ser-elevado.jpg" data-titulo="Ser Elevado"><img src="img/obra-ser-elevado.jpg" alt="Ser Elevado" loading="lazy"></button>
+        <figcaption>Ser Elevado<small>Digital, 2025/2026</small></figcaption>
+      </figure>
+      <figure class="obra">
+        <button class="obra-btn" type="button" data-src="img/obra-guardian-del-bosque.jpg" data-titulo="Guardián del Bosque"><img src="img/obra-guardian-del-bosque.jpg" alt="Guardián del Bosque" loading="lazy"></button>
+        <figcaption>Guardián del Bosque<small>2026</small></figcaption>
+      </figure>
+      <figure class="obra">
+        <button class="obra-btn" type="button" data-src="img/obra-el-que-permanece.jpg" data-titulo="El que Permanece"><img src="img/obra-el-que-permanece.jpg" alt="El que Permanece" loading="lazy"></button>
+        <figcaption>El que Permanece<small>2026</small></figcaption>
+      </figure>
     </div>
-  </section>
+  </div>
 </main>
 
-<footer>
-  <img src="img/sello.png" alt="">
-  © <span id="anio"></span> Noe Pottes · Todas las obras son originales
+<footer class="pie-sitio">
+  <img src="img/emblema.png" alt="">
+  <div class="redes">
+    <a href="https://instagram.com/noepottes" target="_blank" rel="noopener">Instagram</a>
+    <a href="mailto:noelia.m.pottes@gmail.com">Email</a>
+    <a href="https://academianoepottes.com.ar" target="_blank" rel="noopener">Academia de Arte Noe Pottes</a>
+  </div>
+  <p>© <span id="anio"></span> Noe Pottes</p>
 </footer>
 
 <div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Obra ampliada">
-  <button aria-label="Cerrar">×</button>
+  <button type="button" aria-label="Cerrar">×</button>
   <figure><img alt=""><p></p></figure>
 </div>
-
 <script>
   window.EN_PAGINA = {
-    'Obras — Noe Pottes': 'Works — Noe Pottes',
-    'Obras': 'Works',
-    'Obra original': 'Original work',
-    'Cada pieza es obra original, firmada y sellada.': 'Every piece is an original artwork, signed and stamped.',
-    'Obra completa': 'Full piece',
-    'Detalle': 'Detail',
-    'Islas flotantes I': 'Floating Islands I',
-    'Islas flotantes II': 'Floating Islands II',
-    'La ballena': 'The whale',
-    'La ciudad en lo alto': 'The city above',
-    'El árbol': 'The tree',
-    'Las cascadas': 'The waterfalls'
-  };
+    "Archipiélago Azul": "Blue Archipelago",
+    "Atravesar": "Crossing",
+    "Ser Elevado": "Elevated Being",
+    "Guardián del Bosque": "Guardian of the Forest",
+    "El que Permanece": "The One Who Remains",
+    "Obras — Noe Pottes": "Works — Noe Pottes"
+};
 </script>
 <script src="js/pagina.js"></script>
 </body>
