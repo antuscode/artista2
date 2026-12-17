@@ -4,62 +4,71 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bocetos — Noe Pottes</title>
-<meta name="description" content="Bocetos · Noe Pottes, artista plástica e ilustradora.">
+<meta name="description" content="Bocetos · Noe Pottes, artista visual e ilustradora.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="img/icono.png">
 <link rel="apple-touch-icon" href="img/icono-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/pagina.css">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/sitio.css">
 </head>
-<body>
+<body class="sitio">
 
-<header>
-  <div class="fila">
-    <a class="marca" href="index.html"><img src="img/emblema.png" alt=""><span>Noe Pottes</span></a>
-    <nav>
-      <a href="index.html#obra">Obra</a>
-      <a href="index.html#sobre">Sobre mí</a>
-      <a href="index.html#contacto">Contacto</a>
-      <button class="idioma" type="button"></button>
+<header class="cab" id="cabecera">
+  <div class="cab-fila">
+    <a class="logo" href="index.html#principal"><img src="img/firma.png" alt="Noe Pottes"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menú"><span></span><span></span></button>
+    <nav id="menu" aria-label="Principal">
+      <ul>
+        <li class="tiene-sub activo"><a href="obras.html">Obras</a><button class="sub-btn" type="button" aria-expanded="false" aria-label="Mostrar submenú"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+          <ul class="sub">
+            <li><a href="obras.html">Obras</a></li>
+            <li><a href="bocetos.html" aria-current="page">Bocetos</a></li>
+          </ul>
+        </li>
+        <li><a href="arkelyon.html">El universo Arkelyon</a></li>
+        <li><a href="prints.html">Prints</a></li>
+        <li class="tiene-sub"><a href="bio.html">Acerca de</a><button class="sub-btn" type="button" aria-expanded="false" aria-label="Mostrar submenú"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+          <ul class="sub">
+            <li><a href="bio.html">Bio</a></li>
+            <li><a href="fotos.html">Fotos mías</a></li>
+            <li><a href="index.html#contacto">Contacto</a></li>
+          </ul>
+        </li>
+        <li><button class="idioma" type="button"></button></li>
+      </ul>
     </nav>
   </div>
 </header>
 
 <main>
-  <section id="bocetos">
-    <div class="envoltura">
-      <a class="volver" href="index.html#obra">← Volver</a>
-      <div class="cabecera-seccion revelar">
-        <p class="sobretitulo">Bocetos</p>
-        <h2>Antes de la obra</h2>
-        <p class="texto">Apuntes, estudios y primeras ideas: el camino hasta llegar a cada pieza.</p>
-      </div>
-      <!-- TODO: subir los bocetos a img/ y reemplazar cada .pronto por
-           <button class="pieza revelar" data-src="img/boceto-1.jpg" data-titulo="Título"><span class="img" style="background-image:url(img/boceto-1.jpg);background-size:cover;background-position:center"></span><span class="pie"><small>Boceto</small>Título</span></button>
-           (agregar también <div class="visor" id="visor">…</div> como en obras.html) -->
-      <div class="grilla-aire">
-        <div class="pronto revelar">Próximamente</div>
-        <div class="pronto revelar">Próximamente</div>
-        <div class="pronto revelar">Próximamente</div>
-      </div>
+  <div class="pagina">
+    <header class="pag-cab"><h1>Bocetos</h1></header>
+    <!-- TODO: subir los bocetos a img/ y reemplazar cada .pronto por una figura como las de obras.html
+         (botón .obra-btn con data-src y data-titulo; y agregar el bloque <div class="visor" id="visor"> del final de obras.html) -->
+    <div class="grilla-aire">
+        <div class="pronto ">Próximamente</div>
+        <div class="pronto ">Próximamente</div>
+        <div class="pronto ">Próximamente</div>
     </div>
-  </section>
+  </div>
 </main>
 
-<footer>
-  <img src="img/sello.png" alt="">
-  © <span id="anio"></span> Noe Pottes · Todas las obras son originales
+<footer class="pie-sitio">
+  <img src="img/emblema.png" alt="">
+  <div class="redes">
+    <a href="https://instagram.com/noepottes" target="_blank" rel="noopener">Instagram</a>
+    <a href="mailto:noelia.m.pottes@gmail.com">Email</a>
+    <a href="https://academianoepottes.com.ar" target="_blank" rel="noopener">Academia de Arte Noe Pottes</a>
+  </div>
+  <p>© <span id="anio"></span> Noe Pottes</p>
 </footer>
 
 <script>
   window.EN_PAGINA = {
-    'Bocetos — Noe Pottes': 'Sketches — Noe Pottes',
-    'Bocetos': 'Sketches',
-    'Antes de la obra': 'Before the artwork',
-    'Apuntes, estudios y primeras ideas: el camino hasta llegar a cada pieza.': 'Notes, studies and first ideas: the path leading to each piece.'
-  };
+    "Bocetos — Noe Pottes": "Sketches — Noe Pottes"
+};
 </script>
 <script src="js/pagina.js"></script>
 </body>
