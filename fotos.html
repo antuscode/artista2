@@ -4,60 +4,71 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fotos mías — Noe Pottes</title>
-<meta name="description" content="Fotos mías · Noe Pottes, artista plástica e ilustradora.">
+<meta name="description" content="Fotos mías · Noe Pottes, artista visual e ilustradora.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="img/icono.png">
 <link rel="apple-touch-icon" href="img/icono-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/pagina.css">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/sitio.css">
 </head>
-<body>
+<body class="sitio">
 
-<header>
-  <div class="fila">
-    <a class="marca" href="index.html"><img src="img/emblema.png" alt=""><span>Noe Pottes</span></a>
-    <nav>
-      <a href="index.html#obra">Obra</a>
-      <a href="index.html#sobre">Sobre mí</a>
-      <a href="index.html#contacto">Contacto</a>
-      <button class="idioma" type="button"></button>
+<header class="cab" id="cabecera">
+  <div class="cab-fila">
+    <a class="logo" href="index.html#principal"><img src="img/firma.png" alt="Noe Pottes"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menú"><span></span><span></span></button>
+    <nav id="menu" aria-label="Principal">
+      <ul>
+        <li class="tiene-sub"><a href="obras.html">Obras</a><button class="sub-btn" type="button" aria-expanded="false" aria-label="Mostrar submenú"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+          <ul class="sub">
+            <li><a href="obras.html">Obras</a></li>
+            <li><a href="bocetos.html">Bocetos</a></li>
+          </ul>
+        </li>
+        <li><a href="arkelyon.html">El universo Arkelyon</a></li>
+        <li><a href="prints.html">Prints</a></li>
+        <li class="tiene-sub activo"><a href="bio.html">Acerca de</a><button class="sub-btn" type="button" aria-expanded="false" aria-label="Mostrar submenú"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+          <ul class="sub">
+            <li><a href="bio.html">Bio</a></li>
+            <li><a href="fotos.html" aria-current="page">Fotos mías</a></li>
+            <li><a href="index.html#contacto">Contacto</a></li>
+          </ul>
+        </li>
+        <li><button class="idioma" type="button"></button></li>
+      </ul>
     </nav>
   </div>
 </header>
 
 <main>
-  <section id="fotos">
-    <div class="envoltura">
-      <a class="volver" href="index.html#obra">← Volver</a>
-      <div class="cabecera-seccion revelar">
-        <p class="sobretitulo">Fotos mías</p>
-        <h2>Detrás de la obra</h2>
-        <p class="texto">La artista en el taller y en su mundo.</p>
-      </div>
-      <!-- TODO: subir fotos a img/ y reemplazar los .pronto por <img src="img/foto-1.jpg" alt="..."> -->
-      <div class="grilla-aire">
-        <div class="pronto vertical revelar">Próximamente</div>
-        <div class="pronto vertical revelar">Próximamente</div>
-        <div class="pronto vertical revelar">Próximamente</div>
-      </div>
+  <div class="pagina">
+    <header class="pag-cab"><h1>Fotos mías</h1></header>
+    <!-- TODO: subir más fotos a img/ y reemplazar los .pronto por <img class="foto" src="img/foto-2.jpg" alt="..."> -->
+    <div class="grilla-aire">
+        <img class="foto" src="img/noe-dibujando.jpg" alt="Noe Pottes dibujando en su taller" loading="lazy">
+        <div class="pronto vertical">Próximamente</div>
+        <div class="pronto vertical">Próximamente</div>
     </div>
-  </section>
+  </div>
 </main>
 
-<footer>
-  <img src="img/sello.png" alt="">
-  © <span id="anio"></span> Noe Pottes · Todas las obras son originales
+<footer class="pie-sitio">
+  <img src="img/emblema.png" alt="">
+  <div class="redes">
+    <a href="https://instagram.com/noepottes" target="_blank" rel="noopener">Instagram</a>
+    <a href="mailto:noelia.m.pottes@gmail.com">Email</a>
+    <a href="https://academianoepottes.com.ar" target="_blank" rel="noopener">Academia de Arte Noe Pottes</a>
+  </div>
+  <p>© <span id="anio"></span> Noe Pottes</p>
 </footer>
 
 <script>
   window.EN_PAGINA = {
-    'Fotos mías — Noe Pottes': 'Photos of me — Noe Pottes',
-    'Fotos mías': 'Photos of me',
-    'Detrás de la obra': 'Behind the artwork',
-    'La artista en el taller y en su mundo.': 'The artist in her studio and in her world.'
-  };
+    "Noe Pottes dibujando en su taller": "Noe Pottes drawing in her studio",
+    "Fotos mías — Noe Pottes": "Photos of me — Noe Pottes"
+};
 </script>
 <script src="js/pagina.js"></script>
 </body>
