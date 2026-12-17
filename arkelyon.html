@@ -4,70 +4,111 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>El universo Arkelyon — Noe Pottes</title>
-<meta name="description" content="El universo Arkelyon · Noe Pottes, artista plástica e ilustradora.">
+<meta name="description" content="El universo Arkelyon · Noe Pottes, artista visual e ilustradora.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="img/icono.png">
 <link rel="apple-touch-icon" href="img/icono-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/pagina.css">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/sitio.css">
 </head>
-<body>
+<body class="sitio">
 
-<header>
-  <div class="fila">
-    <a class="marca" href="index.html"><img src="img/emblema.png" alt=""><span>Noe Pottes</span></a>
-    <nav>
-      <a href="index.html#obra">Obra</a>
-      <a href="index.html#sobre">Sobre mí</a>
-      <a href="index.html#contacto">Contacto</a>
-      <button class="idioma" type="button"></button>
+<header class="cab" id="cabecera">
+  <div class="cab-fila">
+    <a class="logo" href="index.html#principal"><img src="img/firma.png" alt="Noe Pottes"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menú"><span></span><span></span></button>
+    <nav id="menu" aria-label="Principal">
+      <ul>
+        <li class="tiene-sub"><a href="obras.html">Obras</a><button class="sub-btn" type="button" aria-expanded="false" aria-label="Mostrar submenú"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+          <ul class="sub">
+            <li><a href="obras.html">Obras</a></li>
+            <li><a href="bocetos.html">Bocetos</a></li>
+          </ul>
+        </li>
+        <li><a href="arkelyon.html" aria-current="page">El universo Arkelyon</a></li>
+        <li><a href="prints.html">Prints</a></li>
+        <li class="tiene-sub"><a href="bio.html">Acerca de</a><button class="sub-btn" type="button" aria-expanded="false" aria-label="Mostrar submenú"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+          <ul class="sub">
+            <li><a href="bio.html">Bio</a></li>
+            <li><a href="fotos.html">Fotos mías</a></li>
+            <li><a href="index.html#contacto">Contacto</a></li>
+          </ul>
+        </li>
+        <li><button class="idioma" type="button"></button></li>
+      </ul>
     </nav>
   </div>
 </header>
 
 <main>
-  <section id="arkelyon">
-    <div class="envoltura">
-      <a class="volver" href="index.html#obra">← Volver</a>
-      <div class="cabecera-seccion revelar">
-        <p class="sobretitulo">Universo</p>
-        <h2>El universo Arkelyon</h2>
-      </div>
-      <!-- TODO: escribir la presentación real de Arkelyon y poner imágenes en lugar de los .pronto; ajustar los tres rótulos -->
-      <div class="arkelyon-cuerpo">
-        <div class="revelar">
-          <p class="texto">Presentación del universo Arkelyon: su mundo, sus lugares y sus habitantes.</p>
-        </div>
-        <div class="revelar">
-          <div class="pronto">Arkelyon</div>
-          <div class="mini">
-            <div class="pronto">Lugares</div>
-            <div class="pronto">Seres</div>
-            <div class="pronto">Historia</div>
-          </div>
-        </div>
+  <div class="pagina">
+    <header class="pag-cab">
+      <h1>El universo Arkelyon</h1>
+      <p class="bajada">Otras formas de mundos posibles</p>
+    </header>
+    <img class="ancho" src="img/obra-archipielago-azul.jpg" alt="Archipiélago Azul, obra digital de Noe Pottes, 2026">
+    <div class="dos-col">
+      <p class="cita">¿Qué otras formas de mundo podemos imaginar? ¿Qué posibilidades aparecen cuando la creación artística se aparta de las referencias conocidas y propone nuevas relaciones entre las formas, la naturaleza y la vida?</p>
+      <div class="texto">
+        <p>ARKELYON es un universo visual y narrativo creado por Noe Pottes, integrado por nueve mundos interconectados que conforman una cosmología propia. A través del dibujo, la pintura, la acuarela, las técnicas mixtas y la ilustración digital, la artista desarrolla paisajes, criaturas, entidades y escenarios que construyen geografías imaginarias y abren nuevas posibilidades de percepción.</p>
+        <p>En este proyecto, la imaginación funciona como una forma de explorarla y expandirla. La naturaleza, la energía, la espiritualidad y la transformación son algunas de las dimensiones que atraviesan esta investigación. Elementos orgánicos, estructuras, atmósferas y presencias se articulan en imágenes donde lo reconocible convive con aquello que todavía no tiene una forma definida.</p>
+        <p>Plantea la creación como una práctica capaz de ampliar los límites de lo imaginable. Una invitación a descubrir otras configuraciones de la naturaleza, otras formas de existencia y otras maneras de relacionarnos con aquello que aún está por ser creado.</p>
       </div>
     </div>
-  </section>
+
+    <section class="bloque" id="erks">
+      <h2 class="sec-titulo">ERKS</h2>
+      <div class="texto"><p>ERKS es el primero de los nueve mundos desarrollado en profundidad. Sus dominios, paisajes y habitantes permiten ingresar en una construcción que no responde a una geografía conocida ni a una narración lineal, sino a un sistema de relaciones que se despliega y transforma.</p></div>
+      <!-- TODO: subir imágenes de ERKS (dominios, paisajes, habitantes) y reemplazar los .pronto por <img class="foto" ...> -->
+      <div class="grilla-aire" style="margin-top:36px">
+        <div class="pronto ">Próximamente</div>
+        <div class="pronto ">Próximamente</div>
+        <div class="pronto ">Próximamente</div>
+      </div>
+    </section>
+
+    <section class="bloque" id="propuesta">
+      <h2 class="sec-titulo">Propuesta expositiva</h2>
+      <div class="dos-col centrado">
+        <img src="img/montaje-sala.jpg" alt="Visualización de la propuesta de montaje" loading="lazy">
+        <div class="texto">
+          <p>La propuesta de montaje plantea una sala en penumbras, concebida como un espacio de contemplación y exploración visual. La disposición de las obras, la iluminación y el ambiente sonoro estarán articulados para generar una experiencia envolvente, en la que el visitante pueda aproximarse al universo ARKELYON desde una percepción atenta y sensible.</p>
+          <p>La exposición contará con aproximadamente nueve obras originales, presentadas en distintos formatos. Cada pieza tendrá una iluminación focal e individual. El ambiente sonoro estará compuesto por una selección de audio realizada por la artista, especialmente pensada para acompañar el recorrido y establecer una atmósfera acorde con los mundos y las imágenes que integran el proyecto.</p>
+          <p>Como parte del dispositivo expositivo, se realizará una proyección audiovisual sobre el piso de la sala. Este recurso permitirá extender el universo visual de ARKELYON más allá de los soportes tradicionales, incorporando una dimensión espacial y dinámica que dialogue con las obras exhibidas.</p>
+        </div>
+      </div>
+    </section>
+  </div>
 </main>
 
-<footer>
-  <img src="img/sello.png" alt="">
-  © <span id="anio"></span> Noe Pottes · Todas las obras son originales
+<footer class="pie-sitio">
+  <img src="img/emblema.png" alt="">
+  <div class="redes">
+    <a href="https://instagram.com/noepottes" target="_blank" rel="noopener">Instagram</a>
+    <a href="mailto:noelia.m.pottes@gmail.com">Email</a>
+    <a href="https://academianoepottes.com.ar" target="_blank" rel="noopener">Academia de Arte Noe Pottes</a>
+  </div>
+  <p>© <span id="anio"></span> Noe Pottes</p>
 </footer>
 
 <script>
   window.EN_PAGINA = {
-    'El universo Arkelyon — Noe Pottes': 'The Arkelyon universe — Noe Pottes',
-    'El universo Arkelyon': 'The Arkelyon universe',
-    'Universo': 'Universe',
-    'Presentación del universo Arkelyon: su mundo, sus lugares y sus habitantes.': 'An introduction to the Arkelyon universe: its world, its places and its inhabitants.',
-    'Lugares': 'Places',
-    'Seres': 'Beings',
-    'Historia': 'Story'
-  };
+    "Otras formas de mundos posibles": "Other forms of possible worlds",
+    "Archipiélago Azul, obra digital de Noe Pottes, 2026": "Blue Archipelago, digital artwork by Noe Pottes, 2026",
+    "Visualización de la propuesta de montaje": "Visualization of the installation proposal",
+    "¿Qué otras formas de mundo podemos imaginar? ¿Qué posibilidades aparecen cuando la creación artística se aparta de las referencias conocidas y propone nuevas relaciones entre las formas, la naturaleza y la vida?": "What other forms of world can we imagine? What possibilities appear when artistic creation moves away from familiar references and proposes new relationships between forms, nature and life?",
+    "ARKELYON es un universo visual y narrativo creado por Noe Pottes, integrado por nueve mundos interconectados que conforman una cosmología propia. A través del dibujo, la pintura, la acuarela, las técnicas mixtas y la ilustración digital, la artista desarrolla paisajes, criaturas, entidades y escenarios que construyen geografías imaginarias y abren nuevas posibilidades de percepción.": "ARKELYON is a visual and narrative universe created by Noe Pottes, made up of nine interconnected worlds that form a cosmology of its own. Through drawing, painting, watercolor, mixed media and digital illustration, the artist develops landscapes, creatures, entities and settings that build imaginary geographies and open new possibilities of perception.",
+    "En este proyecto, la imaginación funciona como una forma de explorarla y expandirla. La naturaleza, la energía, la espiritualidad y la transformación son algunas de las dimensiones que atraviesan esta investigación. Elementos orgánicos, estructuras, atmósferas y presencias se articulan en imágenes donde lo reconocible convive con aquello que todavía no tiene una forma definida.": "In this project, imagination works as a way of exploring and expanding it. Nature, energy, spirituality and transformation are some of the dimensions that run through this research. Organic elements, structures, atmospheres and presences are articulated in images where the recognizable coexists with what does not yet have a defined form.",
+    "Plantea la creación como una práctica capaz de ampliar los límites de lo imaginable. Una invitación a descubrir otras configuraciones de la naturaleza, otras formas de existencia y otras maneras de relacionarnos con aquello que aún está por ser creado.": "It presents creation as a practice capable of expanding the limits of the imaginable. An invitation to discover other configurations of nature, other forms of existence and other ways of relating to what is yet to be created.",
+    "ERKS es el primero de los nueve mundos desarrollado en profundidad. Sus dominios, paisajes y habitantes permiten ingresar en una construcción que no responde a una geografía conocida ni a una narración lineal, sino a un sistema de relaciones que se despliega y transforma.": "ERKS is the first of the nine worlds to be developed in depth. Its domains, landscapes and inhabitants allow entry into a construction that does not respond to a known geography or a linear narrative, but to a system of relationships that unfolds and transforms.",
+    "La propuesta de montaje plantea una sala en penumbras, concebida como un espacio de contemplación y exploración visual. La disposición de las obras, la iluminación y el ambiente sonoro estarán articulados para generar una experiencia envolvente, en la que el visitante pueda aproximarse al universo ARKELYON desde una percepción atenta y sensible.": "The installation proposal envisions a dimly lit room, conceived as a space for contemplation and visual exploration. The arrangement of the works, the lighting and the sound environment will be articulated to create an immersive experience, in which visitors can approach the ARKELYON universe through attentive and sensitive perception.",
+    "La exposición contará con aproximadamente nueve obras originales, presentadas en distintos formatos. Cada pieza tendrá una iluminación focal e individual. El ambiente sonoro estará compuesto por una selección de audio realizada por la artista, especialmente pensada para acompañar el recorrido y establecer una atmósfera acorde con los mundos y las imágenes que integran el proyecto.": "The exhibition will include approximately nine original works, presented in different formats. Each piece will have individual focal lighting. The sound environment will consist of an audio selection made by the artist, designed specifically to accompany the visit and establish an atmosphere in tune with the worlds and images that make up the project.",
+    "Como parte del dispositivo expositivo, se realizará una proyección audiovisual sobre el piso de la sala. Este recurso permitirá extender el universo visual de ARKELYON más allá de los soportes tradicionales, incorporando una dimensión espacial y dinámica que dialogue con las obras exhibidas.": "As part of the exhibition design, an audiovisual projection will be shown on the floor of the room. This resource will extend the visual universe of ARKELYON beyond traditional supports, adding a spatial and dynamic dimension that dialogues with the works on display.",
+    "Propuesta expositiva": "Exhibition proposal",
+    "El universo Arkelyon — Noe Pottes": "The Arkelyon universe — Noe Pottes"
+};
 </script>
 <script src="js/pagina.js"></script>
 </body>
