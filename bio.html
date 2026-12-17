@@ -4,69 +4,227 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bio — Noe Pottes</title>
-<meta name="description" content="Bio · Noe Pottes, artista plástica e ilustradora.">
+<meta name="description" content="Bio · Noe Pottes, artista visual e ilustradora.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="img/icono.png">
 <link rel="apple-touch-icon" href="img/icono-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/pagina.css">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/sitio.css">
 </head>
-<body>
+<body class="sitio">
 
-<header>
-  <div class="fila">
-    <a class="marca" href="index.html"><img src="img/emblema.png" alt=""><span>Noe Pottes</span></a>
-    <nav>
-      <a href="index.html#obra">Obra</a>
-      <a href="index.html#sobre">Sobre mí</a>
-      <a href="index.html#contacto">Contacto</a>
-      <button class="idioma" type="button"></button>
+<header class="cab" id="cabecera">
+  <div class="cab-fila">
+    <a class="logo" href="index.html#principal"><img src="img/firma.png" alt="Noe Pottes"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menú"><span></span><span></span></button>
+    <nav id="menu" aria-label="Principal">
+      <ul>
+        <li class="tiene-sub"><a href="obras.html">Obras</a><button class="sub-btn" type="button" aria-expanded="false" aria-label="Mostrar submenú"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+          <ul class="sub">
+            <li><a href="obras.html">Obras</a></li>
+            <li><a href="bocetos.html">Bocetos</a></li>
+          </ul>
+        </li>
+        <li><a href="arkelyon.html">El universo Arkelyon</a></li>
+        <li><a href="prints.html">Prints</a></li>
+        <li class="tiene-sub activo"><a href="bio.html" aria-current="page">Acerca de</a><button class="sub-btn" type="button" aria-expanded="false" aria-label="Mostrar submenú"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+          <ul class="sub">
+            <li><a href="bio.html" aria-current="page">Bio</a></li>
+            <li><a href="fotos.html">Fotos mías</a></li>
+            <li><a href="index.html#contacto">Contacto</a></li>
+          </ul>
+        </li>
+        <li><button class="idioma" type="button"></button></li>
+      </ul>
     </nav>
   </div>
 </header>
 
 <main>
-  <section id="bio">
-    <div class="envoltura">
-      <a class="volver" href="index.html#obra">← Volver</a>
-      <div class="cabecera-seccion revelar">
-        <p class="sobretitulo">Bio</p>
-        <h2>Noe Pottes</h2>
+  <div class="about-cab">
+    <p class="rotulo">Acerca de</p>
+    <h1>Soy Noe Pottes, artista visual, ilustradora y creadora de universos visuales y narrativos.</h1>
+  </div>
+
+  <div class="about-cuerpo">
+    <img src="img/noe-dibujando.jpg" alt="Noe Pottes dibujando en su taller">
+    <div class="texto">
+      <h2 class="sec-titulo">Mundos con identidad, profundidad y continuidad</h2>
+      <p>Con más de quince años de trayectoria, mi práctica articula dibujo, pintura, acuarela, técnicas mixtas e ilustración digital.</p>
+      <p>Mi obra explora las relaciones entre naturaleza, energía, espiritualidad y transformación a través de imágenes de carácter simbólico y narrativo.</p>
+      <a class="boton" href="index.html#contacto">Escribime</a>
+    </div>
+  </div>
+
+  <div class="about-pie">
+    <div class="dos-col bloque">
+      <div class="texto">
+        <h2 class="sec-titulo">Artista</h2>
+        <p>Trabajo con dibujo, pintura, técnicas mixtas e ilustración digital. Me interesa crear mundos con identidad propia, donde personajes, criaturas, formas orgánicas y atmósferas imaginarias construyan relaciones y sugieran narrativas.</p>
       </div>
-      <div class="bio-cuerpo">
-        <div class="emblema revelar" role="img" aria-label="Emblema de Noe Pottes: una ballena sobre la flor de la vida">
-        <svg class="flor" viewBox="0 0 533 440" aria-hidden="true"><circle cx="301" cy="222" r="104"/><circle cx="301.0" cy="118.0" r="104"/><circle cx="391.1" cy="170.0" r="104"/><circle cx="391.1" cy="274.0" r="104"/><circle cx="301.0" cy="326.0" r="104"/><circle cx="210.9" cy="274.0" r="104"/><circle cx="210.9" cy="170.0" r="104"/></svg>
-        <img class="ballena" src="img/ballena.png?v=3" alt="">
-      </div>
-        <div class="revelar">
-          <blockquote>Pinto lugares a los que me gustaría llegar nadando por el aire.</blockquote>
-          <p class="texto">Mundos suspendidos entre la niebla y las estrellas: islas que flotan, cascadas que caen al vacío y ballenas que nadan en el cielo.</p>
-          <p class="texto">Soy artista plástica e ilustradora. Mi trabajo nace de la fantasía, la naturaleza y la geometría sagrada, y busca abrir una ventana a paisajes que solo existen del otro lado del sueño.</p>
-          <p class="texto">Cada pieza es obra original, firmada y sellada.</p>
-          <!-- TODO: agregar acá la biografía completa (formación, exposiciones, trayectoria) -->
-        </div>
+      <div class="texto">
+        <h2 class="sec-titulo">Arkelyon</h2>
+        <p>ARKELYON, mi proyecto autoral central, reúne esta búsqueda en un universo original de nueve mundos interconectados. Mi práctica se sostiene en la investigación, la autoría y el desarrollo de un lenguaje visual propio.</p>
+        <a class="boton" href="arkelyon.html">Conocer Arkelyon</a>
       </div>
     </div>
-  </section>
+
+    <section class="bloque" id="memoria">
+      <div class="dos-col centrado">
+        <img src="img/obra-ser-elevado.jpg" alt="Ser Elevado, obra digital de Noe Pottes" loading="lazy" style="max-width:420px">
+        <div class="texto">
+          <h2 class="sec-titulo">Memoria conceptual</h2>
+          <p>Mi práctica artística parte de una búsqueda simbólica, intuitiva y emocional que explora las relaciones entre naturaleza, energía, espiritualidad y transformación.</p>
+          <p>A través del dibujo, la pintura y la construcción de imágenes narrativas, desarrollo escenarios, figuras y atmósferas que proponen otras formas de percibir la existencia y el vínculo entre el ser y el universo que habita.</p>
+          <p>Me interesa crear imágenes que trascienden su representación individual y funcionen como espacios de exploración. La intuición constituye el punto de partida de mi proceso, que luego se desarrolla mediante investigación, decisiones compositivas y construcción plástica.</p>
+          <p>Busco que cada obra genere una experiencia visual y sensible, abierta a múltiples interpretaciones, donde el espectador pueda descubrir sus propios significados.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque" id="statement">
+      <h2 class="sec-titulo">Statement</h2>
+      <div class="texto columnas">
+          <p>Mi práctica artística nace de la necesidad de explorar aquello que conecta el mundo visible con dimensiones más profundas de la existencia. Me interesa la naturaleza como fuerza viva, la energía que atraviesa los cuerpos y los entornos, los procesos de transformación y las relaciones entre el mundo interior y aquello que nos rodea.</p>
+          <p>Trabajo a través del dibujo, la pintura, la acuarela, las técnicas mixtas y la ilustración digital. Cada lenguaje me permite abordar distintas posibilidades de construcción de la imagen, desarrollar atmósferas y generar escenas en las que lo orgánico, lo simbólico y lo imaginario conviven.</p>
+          <p>Mi búsqueda no se limita a representar una idea o construir una imagen aislada. Me interesa desarrollar universos visuales con una lógica propia, en los que cada elemento pueda establecer relaciones con otros y formar parte de una narrativa más amplia. La creación de personajes, criaturas, escenarios y mitologías responde a esa necesidad de construir mundos que tengan identidad, profundidad y continuidad.</p>
+          <p>ARKELYON es la expresión más amplia de esta investigación. Se trata de un universo original compuesto por nueve mundos interconectados, concebido como una estructura visual y narrativa en permanente desarrollo. A través de él investigo las posibilidades de la imagen para crear relaciones, sugerir historias y abrir espacios de imaginación.</p>
+          <p>Entiendo la práctica artística como un proceso de investigación y construcción de lenguaje. Me interesa preservar la autoría, la intervención humana y la coherencia de cada decisión visual. No busco adaptar mi producción a tendencias pasajeras, sino desarrollar una obra genuina, capaz de sostener su identidad y encontrar distintas formas de encuentro con el público.</p>
+          <p>Mi objetivo es seguir expandiendo esta investigación, profundizando el desarrollo de mi obra y explorando sus posibilidades de circulación en el campo artístico, editorial y expositivo.</p>
+      </div>
+    </section>
+
+    <section class="bloque" id="trayectoria">
+      <h2 class="sec-titulo">Trayectoria</h2>
+      <div class="tres-col">
+        <div>
+          <h3>Exposiciones y participaciones</h3>
+          <ul class="hechos">
+          <li><span class="anio-l">2026</span><span>MIDMAKO, Museo Internacional de la Discapacidad María Kodama.</span></li>
+          <li><span class="anio-l">2024</span><span>Facultad de Derecho, Universidad de Buenos Aires.</span></li>
+          <li><span class="anio-l">2016</span><span>Museo Roca, Buenos Aires.</span></li>
+          <li><span class="anio-l">2015</span><span>Carrousel du Louvre, París.</span></li>
+          <li><span class="anio-l">2015</span><span>Art Framing Gallery, Miami.</span></li>
+          <li><span class="anio-l">2015</span><span>Galería Barcadalua, Florianópolis.</span></li>
+          <li><span class="anio-l">2015</span><span>3.º Salón Nacional de Arte, Santa Fe.</span></li>
+          <li><span class="anio-l">2014</span><span>PRESIÓN, Festival de Gráfica Contemporánea.</span></li>
+          <li><span class="anio-l">2010</span><span>Museo de Artes Visuales Víctor Roverano, Quilmes.</span></li>
+        </ul>
+        </div>
+        <div>
+          <h3>Premios y reconocimientos</h3>
+          <ul class="hechos">
+          <li><span class="anio-l">2024</span><span>Reconocimiento como Artista Visual por trayectoria y aporte a la cultura ítalo-argentina.</span></li>
+          <li><span class="anio-l">2021</span><span>Primer Premio del Público, Galería Braque.</span></li>
+          <li><span class="anio-l">2021</span><span>Mención de Honor, Galería Forma.</span></li>
+          <li><span class="anio-l">2015</span><span>Diploma al Mérito artístico, Florianópolis, Brasil.</span></li>
+        </ul>
+          <h3 style="margin-top:44px">Selecciones y participaciones destacadas</h3>
+          <ul class="hechos">
+          <li><span class="anio-l">2015</span><span>Seleccionada en la Convocatoria Internacional de Mini Pintura, con Rastros.</span></li>
+          <li><span class="anio-l">2015</span><span>Participación en «Blanco y Negro», Xil Art Framing.</span></li>
+          <li><span class="anio-l">2014</span><span>Ciclo Mensuales de Arte, Espacio Rumba.</span></li>
+        </ul>
+        </div>
+        <div class="formacion">
+          <h3>Formación y actividad</h3>
+          <p>Profesora de Artes Visuales — EMBA Quilmes. Orientación en Grabado y Arte Impreso.</p>
+          <h4>Formación complementaria</h4>
+          <p>Curaduría en el Arte Contemporáneo — UTN.BA, 2023.</p>
+          <p>Ilustración Digital — UTN.BA, 2023.</p>
+          <p>Diseño e Ilustración Editorial — UTN.BA, 2026.</p>
+          <h4>Actividad profesional</h4>
+          <p>Artista visual independiente.</p>
+          <p>Directora de Academia de Arte Noe Pottes.</p>
+        </div>
+      </div>
+    </section>
+
+    <details class="desplegable bloque" id="biografia">
+      <summary>Leer la biografía completa</summary>
+      <div class="texto">
+          <p>Noe Pottes (Noelia Melina Potes) es artista visual, ilustradora y creadora de universos visuales y narrativos. Su práctica artística se desarrolla desde hace más de quince años y reúne formación en Artes Visuales, con orientación en Grabado y Arte Impreso, y una investigación multidisciplinaria que atraviesa el dibujo, la pintura, la acuarela, las técnicas mixtas y la ilustración digital.</p>
+          <p>Su obra explora las relaciones entre naturaleza, energía, espiritualidad y transformación, construyendo imágenes de carácter simbólico y narrativo en las que conviven elementos orgánicos, atmósferas imaginarias y escenarios de fuerte identidad visual. A través de distintos lenguajes y procedimientos, desarrolla una búsqueda centrada en la creación de mundos, la construcción de imágenes y la exploración de universos que conectan lo visible con dimensiones interiores y sensibles de la experiencia.</p>
+          <p>Es creadora de ARKELYON, un proyecto autoral de investigación visual y narrativa compuesto por nueve mundos interconectados, con una mitología, personajes, criaturas y escenarios propios. Este universo constituye una línea central de su producción actual y abre posibilidades de desarrollo en distintos formatos, desde la obra original y la ilustración hasta publicaciones, libros, ediciones especiales y proyectos expositivos.</p>
+          <p>A lo largo de su trayectoria ha participado en exposiciones y encuentros artísticos en Argentina y el exterior. Entre sus antecedentes se encuentran presentaciones en el Carrousel du Louvre, París; Art Framing Gallery, Miami; Museo Roca, Buenos Aires; Museo de Artes Visuales Víctor Roverano, Quilmes; y el Festival de Gráfica Contemporánea PRESIÓN. En 2024 recibió un reconocimiento como Artista Visual por su trayectoria y aporte a la cultura ítalo-argentina, otorgado en la Facultad de Derecho de la Universidad de Buenos Aires. En 2026, obras de su producción fueron incorporadas a la colección del Museo Internacional de la Discapacidad María Kodama (MIDMAKO).</p>
+          <p>En paralelo a su producción artística, creó y dirige la Academia de Arte Noe Pottes, proyecto independiente desde el que desarrolla actividad docente y de formación. Esta experiencia expresa también su capacidad para construir, gestionar y sostener una estructura profesional propia.</p>
+          <p>Actualmente trabaja en la consolidación de su identidad autoral, la expansión de ARKELYON y el desarrollo de nuevas formas de circulación y comercialización de su obra, con el objetivo de ampliar su presencia en el ámbito artístico y editorial, fortalecer vínculos profesionales y construir una carrera sostenible sin comprometer la autonomía de su lenguaje visual.</p>
+      </div>
+    </details>
+  </div>
 </main>
 
-<footer>
-  <img src="img/sello.png" alt="">
-  © <span id="anio"></span> Noe Pottes · Todas las obras son originales
+<footer class="pie-sitio">
+  <img src="img/emblema.png" alt="">
+  <div class="redes">
+    <a href="https://instagram.com/noepottes" target="_blank" rel="noopener">Instagram</a>
+    <a href="mailto:noelia.m.pottes@gmail.com">Email</a>
+    <a href="https://academianoepottes.com.ar" target="_blank" rel="noopener">Academia de Arte Noe Pottes</a>
+  </div>
+  <p>© <span id="anio"></span> Noe Pottes</p>
 </footer>
 
 <script>
   window.EN_PAGINA = {
-    'Bio — Noe Pottes': 'Bio — Noe Pottes',
-    'Bio': 'Bio',
-    'Emblema de Noe Pottes: una ballena sobre la flor de la vida': 'Noe Pottes emblem: a whale over the flower of life',
-    'Pinto lugares a los que me gustaría llegar nadando por el aire.': 'I paint places I would love to reach by swimming through the air.',
-    'Mundos suspendidos entre la niebla y las estrellas: islas que flotan, cascadas que caen al vacío y ballenas que nadan en el cielo.': 'Worlds suspended between mist and stars: floating islands, waterfalls pouring into the void and whales that swim across the sky.',
-    'Soy artista plástica e ilustradora. Mi trabajo nace de la fantasía, la naturaleza y la geometría sagrada, y busca abrir una ventana a paisajes que solo existen del otro lado del sueño.': 'I am a visual artist and illustrator. My work is born from fantasy, nature and sacred geometry, and seeks to open a window onto landscapes that only exist on the other side of dreams.',
-    'Cada pieza es obra original, firmada y sellada.': 'Every piece is an original artwork, signed and stamped.'
-  };
+    "Noe Pottes dibujando en su taller": "Noe Pottes drawing in her studio",
+    "Ser Elevado, obra digital de Noe Pottes": "Elevated Being, digital artwork by Noe Pottes",
+    "Soy Noe Pottes, artista visual, ilustradora y creadora de universos visuales y narrativos.": "I am Noe Pottes, a visual artist, illustrator and creator of visual and narrative universes.",
+    "Mundos con identidad, profundidad y continuidad": "Worlds with identity, depth and continuity",
+    "Con más de quince años de trayectoria, mi práctica articula dibujo, pintura, acuarela, técnicas mixtas e ilustración digital.": "With more than fifteen years of experience, my practice brings together drawing, painting, watercolor, mixed media and digital illustration.",
+    "Mi obra explora las relaciones entre naturaleza, energía, espiritualidad y transformación a través de imágenes de carácter simbólico y narrativo.": "My work explores the relationships between nature, energy, spirituality and transformation through symbolic and narrative images.",
+    "Artista": "Artist",
+    "Conocer Arkelyon": "Discover Arkelyon",
+    "Trabajo con dibujo, pintura, técnicas mixtas e ilustración digital. Me interesa crear mundos con identidad propia, donde personajes, criaturas, formas orgánicas y atmósferas imaginarias construyan relaciones y sugieran narrativas.": "I work with drawing, painting, mixed media and digital illustration. I am interested in creating worlds with their own identity, where characters, creatures, organic forms and imaginary atmospheres build relationships and suggest narratives.",
+    "ARKELYON, mi proyecto autoral central, reúne esta búsqueda en un universo original de nueve mundos interconectados. Mi práctica se sostiene en la investigación, la autoría y el desarrollo de un lenguaje visual propio.": "ARKELYON, my central authorial project, brings this search together in an original universe of nine interconnected worlds. My practice rests on research, authorship and the development of a visual language of my own.",
+    "Memoria conceptual": "Conceptual rationale",
+    "Mi práctica artística parte de una búsqueda simbólica, intuitiva y emocional que explora las relaciones entre naturaleza, energía, espiritualidad y transformación.": "My artistic practice stems from a symbolic, intuitive and emotional search that explores the relationships between nature, energy, spirituality and transformation.",
+    "A través del dibujo, la pintura y la construcción de imágenes narrativas, desarrollo escenarios, figuras y atmósferas que proponen otras formas de percibir la existencia y el vínculo entre el ser y el universo que habita.": "Through drawing, painting and the construction of narrative images, I develop scenes, figures and atmospheres that propose other ways of perceiving existence and the bond between a being and the universe it inhabits.",
+    "Me interesa crear imágenes que trascienden su representación individual y funcionen como espacios de exploración. La intuición constituye el punto de partida de mi proceso, que luego se desarrolla mediante investigación, decisiones compositivas y construcción plástica.": "I am interested in creating images that go beyond their individual representation and work as spaces of exploration. Intuition is the starting point of my process, which then develops through research, compositional decisions and plastic construction.",
+    "Busco que cada obra genere una experiencia visual y sensible, abierta a múltiples interpretaciones, donde el espectador pueda descubrir sus propios significados.": "I want each work to generate a visual and sensory experience, open to multiple interpretations, where viewers can discover their own meanings.",
+    "Statement": "Statement",
+    "Mi práctica artística nace de la necesidad de explorar aquello que conecta el mundo visible con dimensiones más profundas de la existencia. Me interesa la naturaleza como fuerza viva, la energía que atraviesa los cuerpos y los entornos, los procesos de transformación y las relaciones entre el mundo interior y aquello que nos rodea.": "My artistic practice is born from the need to explore what connects the visible world with deeper dimensions of existence. I am interested in nature as a living force, the energy that runs through bodies and environments, processes of transformation, and the relationships between the inner world and what surrounds us.",
+    "Trabajo a través del dibujo, la pintura, la acuarela, las técnicas mixtas y la ilustración digital. Cada lenguaje me permite abordar distintas posibilidades de construcción de la imagen, desarrollar atmósferas y generar escenas en las que lo orgánico, lo simbólico y lo imaginario conviven.": "I work through drawing, painting, watercolor, mixed media and digital illustration. Each language allows me to approach different possibilities for constructing an image, to develop atmospheres and to generate scenes in which the organic, the symbolic and the imaginary coexist.",
+    "Mi búsqueda no se limita a representar una idea o construir una imagen aislada. Me interesa desarrollar universos visuales con una lógica propia, en los que cada elemento pueda establecer relaciones con otros y formar parte de una narrativa más amplia. La creación de personajes, criaturas, escenarios y mitologías responde a esa necesidad de construir mundos que tengan identidad, profundidad y continuidad.": "My search is not limited to representing an idea or building an isolated image. I am interested in developing visual universes with their own logic, in which each element can establish relationships with others and be part of a broader narrative. The creation of characters, creatures, settings and mythologies responds to that need to build worlds with identity, depth and continuity.",
+    "ARKELYON es la expresión más amplia de esta investigación. Se trata de un universo original compuesto por nueve mundos interconectados, concebido como una estructura visual y narrativa en permanente desarrollo. A través de él investigo las posibilidades de la imagen para crear relaciones, sugerir historias y abrir espacios de imaginación.": "ARKELYON is the broadest expression of this research. It is an original universe made up of nine interconnected worlds, conceived as a visual and narrative structure in permanent development. Through it I investigate the possibilities of the image to create relationships, suggest stories and open spaces for imagination.",
+    "Entiendo la práctica artística como un proceso de investigación y construcción de lenguaje. Me interesa preservar la autoría, la intervención humana y la coherencia de cada decisión visual. No busco adaptar mi producción a tendencias pasajeras, sino desarrollar una obra genuina, capaz de sostener su identidad y encontrar distintas formas de encuentro con el público.": "I understand artistic practice as a process of research and language construction. I am interested in preserving authorship, human intervention and the coherence of every visual decision. I do not seek to adapt my production to passing trends, but to develop a genuine body of work, able to sustain its identity and find different ways of meeting the public.",
+    "Mi objetivo es seguir expandiendo esta investigación, profundizando el desarrollo de mi obra y explorando sus posibilidades de circulación en el campo artístico, editorial y expositivo.": "My goal is to keep expanding this research, deepening the development of my work and exploring its possibilities for circulation in the artistic, editorial and exhibition fields.",
+    "Trayectoria": "Career",
+    "Exposiciones y participaciones": "Exhibitions and participations",
+    "Premios y reconocimientos": "Awards and recognitions",
+    "Selecciones y participaciones destacadas": "Selections and notable participations",
+    "Formación y actividad": "Training and activity",
+    "Formación complementaria": "Complementary training",
+    "Actividad profesional": "Professional activity",
+    "Profesora de Artes Visuales — EMBA Quilmes. Orientación en Grabado y Arte Impreso.": "Visual Arts Teacher — EMBA Quilmes. Focus on Printmaking and Printed Art.",
+    "Curaduría en el Arte Contemporáneo — UTN.BA, 2023.": "Curating in Contemporary Art — UTN.BA, 2023.",
+    "Ilustración Digital — UTN.BA, 2023.": "Digital Illustration — UTN.BA, 2023.",
+    "Diseño e Ilustración Editorial — UTN.BA, 2026.": "Editorial Design and Illustration — UTN.BA, 2026.",
+    "Artista visual independiente.": "Independent visual artist.",
+    "Directora de Academia de Arte Noe Pottes.": "Director of the Noe Pottes Art Academy.",
+    "Biografía": "Biography",
+    "Leer la biografía completa": "Read the full biography",
+    "Noe Pottes (Noelia Melina Potes) es artista visual, ilustradora y creadora de universos visuales y narrativos. Su práctica artística se desarrolla desde hace más de quince años y reúne formación en Artes Visuales, con orientación en Grabado y Arte Impreso, y una investigación multidisciplinaria que atraviesa el dibujo, la pintura, la acuarela, las técnicas mixtas y la ilustración digital.": "Noe Pottes (Noelia Melina Potes) is a visual artist, illustrator and creator of visual and narrative universes. Her artistic practice has developed for more than fifteen years and combines training in Visual Arts, with a focus on Printmaking and Printed Art, with multidisciplinary research that runs through drawing, painting, watercolor, mixed media and digital illustration.",
+    "Su obra explora las relaciones entre naturaleza, energía, espiritualidad y transformación, construyendo imágenes de carácter simbólico y narrativo en las que conviven elementos orgánicos, atmósferas imaginarias y escenarios de fuerte identidad visual. A través de distintos lenguajes y procedimientos, desarrolla una búsqueda centrada en la creación de mundos, la construcción de imágenes y la exploración de universos que conectan lo visible con dimensiones interiores y sensibles de la experiencia.": "Her work explores the relationships between nature, energy, spirituality and transformation, building symbolic and narrative images in which organic elements, imaginary atmospheres and settings with a strong visual identity coexist. Through different languages and procedures, she pursues a search centered on the creation of worlds, the construction of images and the exploration of universes that connect the visible with the inner and sensitive dimensions of experience.",
+    "Es creadora de ARKELYON, un proyecto autoral de investigación visual y narrativa compuesto por nueve mundos interconectados, con una mitología, personajes, criaturas y escenarios propios. Este universo constituye una línea central de su producción actual y abre posibilidades de desarrollo en distintos formatos, desde la obra original y la ilustración hasta publicaciones, libros, ediciones especiales y proyectos expositivos.": "She is the creator of ARKELYON, an authorial project of visual and narrative research made up of nine interconnected worlds, with its own mythology, characters, creatures and settings. This universe is a central line of her current production and opens up possibilities for development in different formats, from original artwork and illustration to publications, books, special editions and exhibition projects.",
+    "A lo largo de su trayectoria ha participado en exposiciones y encuentros artísticos en Argentina y el exterior. Entre sus antecedentes se encuentran presentaciones en el Carrousel du Louvre, París; Art Framing Gallery, Miami; Museo Roca, Buenos Aires; Museo de Artes Visuales Víctor Roverano, Quilmes; y el Festival de Gráfica Contemporánea PRESIÓN. En 2024 recibió un reconocimiento como Artista Visual por su trayectoria y aporte a la cultura ítalo-argentina, otorgado en la Facultad de Derecho de la Universidad de Buenos Aires. En 2026, obras de su producción fueron incorporadas a la colección del Museo Internacional de la Discapacidad María Kodama (MIDMAKO).": "Throughout her career she has taken part in exhibitions and art events in Argentina and abroad. Her record includes presentations at the Carrousel du Louvre, Paris; Art Framing Gallery, Miami; Museo Roca, Buenos Aires; Museo de Artes Visuales Víctor Roverano, Quilmes; and the PRESIÓN Contemporary Graphics Festival. In 2024 she received recognition as a Visual Artist for her career and contribution to Italian-Argentine culture, awarded at the Faculty of Law of the University of Buenos Aires. In 2026, works from her production were added to the collection of the María Kodama International Museum of Disability (MIDMAKO).",
+    "En paralelo a su producción artística, creó y dirige la Academia de Arte Noe Pottes, proyecto independiente desde el que desarrolla actividad docente y de formación. Esta experiencia expresa también su capacidad para construir, gestionar y sostener una estructura profesional propia.": "Alongside her artistic production, she created and directs the Noe Pottes Art Academy, an independent project from which she carries out teaching and training activities. This experience also reflects her ability to build, manage and sustain a professional structure of her own.",
+    "Actualmente trabaja en la consolidación de su identidad autoral, la expansión de ARKELYON y el desarrollo de nuevas formas de circulación y comercialización de su obra, con el objetivo de ampliar su presencia en el ámbito artístico y editorial, fortalecer vínculos profesionales y construir una carrera sostenible sin comprometer la autonomía de su lenguaje visual.": "She is currently working on consolidating her authorial identity, expanding ARKELYON and developing new ways of circulating and marketing her work, with the aim of broadening her presence in the artistic and publishing fields, strengthening professional ties and building a sustainable career without compromising the autonomy of her visual language.",
+    "Facultad de Derecho, Universidad de Buenos Aires.": "Faculty of Law, University of Buenos Aires.",
+    "Carrousel du Louvre, París.": "Carrousel du Louvre, Paris.",
+    "3.º Salón Nacional de Arte, Santa Fe.": "3rd National Art Salon, Santa Fe.",
+    "PRESIÓN, Festival de Gráfica Contemporánea.": "PRESIÓN, Contemporary Graphics Festival.",
+    "Museo de Artes Visuales Víctor Roverano, Quilmes.": "Víctor Roverano Visual Arts Museum, Quilmes.",
+    "Reconocimiento como Artista Visual por trayectoria y aporte a la cultura ítalo-argentina.": "Recognition as a Visual Artist for her career and contribution to Italian-Argentine culture.",
+    "Primer Premio del Público, Galería Braque.": "First Audience Award, Galería Braque.",
+    "Mención de Honor, Galería Forma.": "Honorable Mention, Galería Forma.",
+    "Diploma al Mérito artístico, Florianópolis, Brasil.": "Diploma of Artistic Merit, Florianópolis, Brazil.",
+    "Seleccionada en la Convocatoria Internacional de Mini Pintura, con Rastros.": "Selected in the International Mini Painting Call, with Rastros.",
+    "Participación en «Blanco y Negro», Xil Art Framing.": "Participation in “Blanco y Negro”, Xil Art Framing.",
+    "Ciclo Mensuales de Arte, Espacio Rumba.": "Monthly Art Series, Espacio Rumba.",
+    "Bio — Noe Pottes": "Bio — Noe Pottes"
+};
 </script>
 <script src="js/pagina.js"></script>
 </body>
